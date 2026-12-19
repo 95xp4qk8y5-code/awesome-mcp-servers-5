@@ -280,6 +280,18 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 
 ---
 
+## 🏷️ Listed Badge
+
+If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+
+[![Listed in Awesome MCP Servers](https://img.shields.io/badge/Listed_in-Awesome_MCP_Servers-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/mcp-servers/)
+
+```markdown
+[![Listed in Awesome MCP Servers](https://img.shields.io/badge/Listed_in-Awesome_MCP_Servers-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/mcp-servers/)
+```
+
+---
+
 ## 🔗 Related Directories
 
 Independent companion indexes for adjacent categories (browse or star only if useful):

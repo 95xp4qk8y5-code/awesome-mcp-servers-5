@@ -2,7 +2,7 @@
 
 > Curated directory of Model Context Protocol (MCP) servers with automated CI quality checks (live URL, non-archived repo, active maintenance) and fast auto-merge for humans and AI agents.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-mcp-servers --body 
 browser-web, developer-tools, databases-storage, search-knowledge, productivity-apps, cloud-devops, remote-mcp, clients-sdks, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/mcp-servers/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/submit.schema.json
 - Complete JSON Index (146 entries): https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
