@@ -1,0 +1,17 @@
+{
+  "name": "Playwright MCP",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "description": "Official Microsoft Playwright MCP server enabling LLMs to interact with web pages via structured accessibility snapshots.",
+  "category": "browser-web",
+  "tags": [
+    "mcp",
+    "playwright",
+    "browser"
+  ],
+  "github": "https://github.com/microsoft/playwright-mcp",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

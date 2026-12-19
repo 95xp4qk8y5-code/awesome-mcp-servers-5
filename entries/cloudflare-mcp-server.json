@@ -1,0 +1,17 @@
+{
+  "name": "Cloudflare MCP Server",
+  "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "description": "MCP servers for managing Cloudflare Workers, KV, R2, D1, DNS, and observability directly from AI agents.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "cloudflare",
+    "workers"
+  ],
+  "github": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

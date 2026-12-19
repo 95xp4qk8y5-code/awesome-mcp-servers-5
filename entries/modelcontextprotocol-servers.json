@@ -1,0 +1,17 @@
+{
+  "name": "Model Context Protocol Servers",
+  "url": "https://github.com/modelcontextprotocol/servers",
+  "description": "Official reference implementations of Model Context Protocol servers maintained by the MCP team.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "official",
+    "reference"
+  ],
+  "github": "https://github.com/modelcontextprotocol/servers",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

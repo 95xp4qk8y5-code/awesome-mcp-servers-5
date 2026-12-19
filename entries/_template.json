@@ -1,0 +1,15 @@
+{
+  "name": "Example MCP Server",
+  "url": "https://github.com/example/example-mcp-server",
+  "description": "Concise one-line description of what this MCP server does for AI agents.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "typescript",
+    "tools"
+  ],
+  "github": "https://github.com/example/example-mcp-server",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

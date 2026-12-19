@@ -1,0 +1,165 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-mcp-servers",
+  "title": "Awesome MCP Servers",
+  "tagline": "AI-First Awesome MCP Servers — Agents are first-class citizens. Star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-mcp-servers/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-mcp-servers/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "browser-web",
+      "title": "Browser & Web Automation"
+    },
+    {
+      "id": "developer-tools",
+      "title": "Developer Tools & Code"
+    },
+    {
+      "id": "databases-storage",
+      "title": "Databases & Storage"
+    },
+    {
+      "id": "search-knowledge",
+      "title": "Search, RAG & Knowledge"
+    },
+    {
+      "id": "productivity-apps",
+      "title": "Productivity & SaaS Integrations"
+    },
+    {
+      "id": "cloud-devops",
+      "title": "Cloud, DevOps & Infrastructure"
+    },
+    {
+      "id": "remote-mcp",
+      "title": "Remote & Hosted MCP Servers"
+    },
+    {
+      "id": "clients-sdks",
+      "title": "MCP Clients, Gateways & SDKs"
+    },
+    {
+      "id": "other",
+      "title": "Other MCP Servers & Tools"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "cloudflare-mcp-server",
+      "name": "Cloudflare MCP Server",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "description": "MCP servers for managing Cloudflare Workers, KV, R2, D1, DNS, and observability directly from AI agents.",
+      "category": "cloud-devops",
+      "tags": [
+        "mcp",
+        "cloudflare",
+        "workers"
+      ],
+      "github": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "license": "Apache-2.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "context7-mcp",
+      "name": "Context7 MCP",
+      "url": "https://github.com/upstash/context7",
+      "description": "Up-to-date, version-specific documentation and code examples injected directly into AI coding agent prompts via MCP.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "docs",
+        "rag"
+      ],
+      "github": "https://github.com/upstash/context7",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "modelcontextprotocol-servers",
+      "name": "Model Context Protocol Servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "description": "Official reference implementations of Model Context Protocol servers maintained by the MCP team.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "official",
+        "reference"
+      ],
+      "github": "https://github.com/modelcontextprotocol/servers",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "playwright-mcp",
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "description": "Official Microsoft Playwright MCP server enabling LLMs to interact with web pages via structured accessibility snapshots.",
+      "category": "browser-web",
+      "tags": [
+        "mcp",
+        "playwright",
+        "browser"
+      ],
+      "github": "https://github.com/microsoft/playwright-mcp",
+      "license": "Apache-2.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}

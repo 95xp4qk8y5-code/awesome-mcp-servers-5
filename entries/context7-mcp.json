@@ -1,0 +1,17 @@
+{
+  "name": "Context7 MCP",
+  "url": "https://github.com/upstash/context7",
+  "description": "Up-to-date, version-specific documentation and code examples injected directly into AI coding agent prompts via MCP.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "docs",
+    "rag"
+  ],
+  "github": "https://github.com/upstash/context7",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

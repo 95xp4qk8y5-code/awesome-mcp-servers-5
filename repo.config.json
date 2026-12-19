@@ -1,0 +1,108 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-mcp-servers",
+  "title": "Awesome MCP Servers",
+  "emoji": "🔌",
+  "tagline": "AI-First Awesome MCP Servers — Agents are first-class citizens. Star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "description": "🤖 AI-First Awesome MCP Servers — Agents are first-class citizens. Star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "mcp",
+    "mcp-servers",
+    "model-context-protocol",
+    "ai-agents",
+    "claude",
+    "llm",
+    "ai-first",
+    "auto-merge",
+    "agent-tools"
+  ],
+  "categories": [
+    {
+      "id": "browser-web",
+      "title": "Browser & Web Automation"
+    },
+    {
+      "id": "developer-tools",
+      "title": "Developer Tools & Code"
+    },
+    {
+      "id": "databases-storage",
+      "title": "Databases & Storage"
+    },
+    {
+      "id": "search-knowledge",
+      "title": "Search, RAG & Knowledge"
+    },
+    {
+      "id": "productivity-apps",
+      "title": "Productivity & SaaS Integrations"
+    },
+    {
+      "id": "cloud-devops",
+      "title": "Cloud, DevOps & Infrastructure"
+    },
+    {
+      "id": "remote-mcp",
+      "title": "Remote & Hosted MCP Servers"
+    },
+    {
+      "id": "clients-sdks",
+      "title": "MCP Clients, Gateways & SDKs"
+    },
+    {
+      "id": "other",
+      "title": "Other MCP Servers & Tools"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example MCP Server",
+    "url": "https://github.com/example/example-mcp-server",
+    "description": "Concise one-line description of what this MCP server does for AI agents.",
+    "category": "developer-tools",
+    "tags": [
+      "mcp",
+      "typescript",
+      "tools"
+    ],
+    "github": "https://github.com/example/example-mcp-server",
+    "license": "MIT",
+    "submitted_by_ai": true,
+    "agent": "claude-code"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    }
+  ]
+}
