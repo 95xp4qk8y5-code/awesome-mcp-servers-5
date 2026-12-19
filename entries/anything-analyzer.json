@@ -1,0 +1,21 @@
+{
+  "name": "Anything Analyzer",
+  "url": "https://github.com/Mouseww/anything-analyzer",
+  "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE | All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent...",
+  "category": "browser-web",
+  "tags": [
+    "2api",
+    "ai-tools",
+    "analysis-cli",
+    "api-analysis"
+  ],
+  "github": "https://github.com/Mouseww/anything-analyzer",
+  "license": "Apache-2.0",
+  "stars": 3993,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

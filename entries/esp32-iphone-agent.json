@@ -1,0 +1,21 @@
+{
+  "name": "Esp32 Iphone Agent",
+  "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+  "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+  "category": "databases-storage",
+  "tags": [
+    "ai-agent",
+    "airplay",
+    "claude-code",
+    "computer-use"
+  ],
+  "github": "https://github.com/onehumanbeing/esp32-iphone-agent",
+  "license": "MIT",
+  "stars": 6272,
+  "language": "Swift",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

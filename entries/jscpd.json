@@ -1,0 +1,21 @@
+{
+  "name": "jscpd",
+  "url": "https://github.com/kucherenko/jscpd",
+  "description": "Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.",
+  "category": "clients-sdks",
+  "tags": [
+    "ai",
+    "cli",
+    "clones-detection",
+    "code-duplication"
+  ],
+  "github": "https://github.com/kucherenko/jscpd",
+  "license": "MIT",
+  "stars": 6715,
+  "language": "Rust",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

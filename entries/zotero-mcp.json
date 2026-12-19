@@ -1,0 +1,21 @@
+{
+  "name": "Zotero Mcp",
+  "url": "https://github.com/54yyyu/zotero-mcp",
+  "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/54yyyu/zotero-mcp",
+  "license": "MIT",
+  "stars": 6485,
+  "language": "Python",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

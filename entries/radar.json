@@ -1,0 +1,21 @@
+{
+  "name": "radar",
+  "url": "https://github.com/skyhook-io/radar",
+  "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all...",
+  "category": "cloud-devops",
+  "tags": [
+    "ai-agents",
+    "argocd",
+    "cloud-native",
+    "fluxcd"
+  ],
+  "github": "https://github.com/skyhook-io/radar",
+  "license": "Apache-2.0",
+  "stars": 4490,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

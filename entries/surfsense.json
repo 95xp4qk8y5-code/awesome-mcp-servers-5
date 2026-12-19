@@ -1,0 +1,21 @@
+{
+  "name": "SurfSense",
+  "url": "https://github.com/MODSetter/SurfSense",
+  "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+  "category": "search-knowledge",
+  "tags": [
+    "air-gapped",
+    "document-ai",
+    "electron",
+    "flashcards"
+  ],
+  "github": "https://github.com/MODSetter/SurfSense",
+  "license": "Apache-2.0",
+  "stars": 17523,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

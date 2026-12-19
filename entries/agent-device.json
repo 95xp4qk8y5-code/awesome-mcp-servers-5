@@ -1,0 +1,21 @@
+{
+  "name": "Agent Device",
+  "url": "https://github.com/callstack/agent-device",
+  "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
+  "category": "browser-web",
+  "tags": [
+    "adb",
+    "agentic-ai",
+    "agents",
+    "ai-agents"
+  ],
+  "github": "https://github.com/callstack/agent-device",
+  "license": "MIT",
+  "stars": 5811,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

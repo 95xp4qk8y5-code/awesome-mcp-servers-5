@@ -1,0 +1,21 @@
+{
+  "name": "coral",
+  "url": "https://github.com/withcoral/coral",
+  "description": "Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens.",
+  "category": "remote-mcp",
+  "tags": [
+    "agent-security",
+    "ai-agents",
+    "code-mode",
+    "mcp"
+  ],
+  "github": "https://github.com/withcoral/coral",
+  "license": "Apache-2.0",
+  "stars": 5051,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

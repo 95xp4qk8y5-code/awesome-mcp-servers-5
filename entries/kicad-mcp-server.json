@@ -1,0 +1,21 @@
+{
+  "name": "KiCAD MCP Server",
+  "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+  "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
+  "category": "developer-tools",
+  "tags": [
+    "ai",
+    "claude",
+    "eda",
+    "electronics"
+  ],
+  "github": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+  "license": "MIT",
+  "stars": 4016,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

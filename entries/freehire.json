@@ -1,0 +1,21 @@
+{
+  "name": "freehire",
+  "url": "https://github.com/strelov1/freehire",
+  "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+  "category": "browser-web",
+  "tags": [
+    "ats",
+    "career",
+    "golang",
+    "hiring"
+  ],
+  "github": "https://github.com/strelov1/freehire",
+  "license": "MIT",
+  "stars": 4052,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

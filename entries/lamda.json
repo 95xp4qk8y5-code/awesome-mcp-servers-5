@@ -1,0 +1,21 @@
+{
+  "name": "lamda",
+  "url": "https://github.com/firerpa/lamda",
+  "description": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device...",
+  "category": "remote-mcp",
+  "tags": [
+    "adb",
+    "agents",
+    "ai",
+    "ai-agents"
+  ],
+  "github": "https://github.com/firerpa/lamda",
+  "license": "MIT",
+  "stars": 8835,
+  "language": "Python",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

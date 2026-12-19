@@ -1,0 +1,20 @@
+{
+  "name": "wslmanager",
+  "url": "https://github.com/bostrot/wslmanager",
+  "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
+  "category": "cloud-devops",
+  "tags": [
+    "ai",
+    "developer-tools",
+    "docker",
+    "flutter"
+  ],
+  "github": "https://github.com/bostrot/wslmanager",
+  "stars": 4104,
+  "language": "Dart",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Mobile Mcp",
+  "url": "https://github.com/mobile-next/mobile-mcp",
+  "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+  "category": "clients-sdks",
+  "tags": [
+    "agent",
+    "android",
+    "android-automation",
+    "appium-alternative"
+  ],
+  "github": "https://github.com/mobile-next/mobile-mcp",
+  "license": "Apache-2.0",
+  "stars": 11455,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

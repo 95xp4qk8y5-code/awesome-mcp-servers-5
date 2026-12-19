@@ -1,0 +1,20 @@
+{
+  "name": "Dsh Infinite Gen 5",
+  "url": "https://github.com/Minglink/dsh-infinite-gen-5",
+  "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+  "category": "developer-tools",
+  "tags": [
+    "ai-agent",
+    "antigravity",
+    "binary-analysis",
+    "claude-code"
+  ],
+  "github": "https://github.com/Minglink/dsh-infinite-gen-5",
+  "stars": 5142,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

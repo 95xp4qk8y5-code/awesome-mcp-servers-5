@@ -1,0 +1,21 @@
+{
+  "name": "Trail Code",
+  "url": "https://github.com/trailhq/Trail-Code",
+  "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "cli"
+  ],
+  "github": "https://github.com/trailhq/Trail-Code",
+  "license": "MIT",
+  "stars": 11837,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

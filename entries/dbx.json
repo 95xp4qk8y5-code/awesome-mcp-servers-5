@@ -1,0 +1,21 @@
+{
+  "name": "dbx",
+  "url": "https://github.com/t8y2/dbx",
+  "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持...",
+  "category": "databases-storage",
+  "tags": [
+    "ai",
+    "cli",
+    "clickhouse",
+    "database"
+  ],
+  "github": "https://github.com/t8y2/dbx",
+  "license": "Apache-2.0",
+  "stars": 33948,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "TREK",
+  "url": "https://github.com/liketrek/TREK",
+  "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
+  "category": "search-knowledge",
+  "tags": [
+    "budget-tracker",
+    "collaborative",
+    "docker",
+    "itinerary"
+  ],
+  "github": "https://github.com/liketrek/TREK",
+  "license": "AGPL-3.0",
+  "stars": 16438,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "spree",
+  "url": "https://github.com/spree/spree",
+  "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+  "category": "cloud-devops",
+  "tags": [
+    "ai-agents",
+    "b2b-commerce",
+    "docker",
+    "e-commerce"
+  ],
+  "github": "https://github.com/spree/spree",
+  "license": "BSD-3-Clause",
+  "stars": 15897,
+  "language": "Ruby",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

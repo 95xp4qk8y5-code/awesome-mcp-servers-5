@@ -1,0 +1,20 @@
+{
+  "name": "kaiju",
+  "url": "https://github.com/KaijuEngine/kaiju",
+  "description": "Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation.",
+  "category": "developer-tools",
+  "tags": [
+    "2d-game-engine",
+    "3d-game-engine",
+    "ai-agents",
+    "ai-assisted"
+  ],
+  "github": "https://github.com/KaijuEngine/kaiju",
+  "stars": 4776,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

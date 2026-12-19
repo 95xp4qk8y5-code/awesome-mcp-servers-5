@@ -1,0 +1,21 @@
+{
+  "name": "Gpt Researcher",
+  "url": "https://github.com/assafelovic/gpt-researcher",
+  "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+  "category": "browser-web",
+  "tags": [
+    "agent",
+    "ai",
+    "automation",
+    "deepresearch"
+  ],
+  "github": "https://github.com/assafelovic/gpt-researcher",
+  "license": "Apache-2.0",
+  "stars": 31242,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

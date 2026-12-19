@@ -1,0 +1,21 @@
+{
+  "name": "nightingale",
+  "url": "https://github.com/ccfos/nightingale",
+  "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+  "category": "databases-storage",
+  "tags": [
+    "aiops",
+    "alerting",
+    "alertmanager",
+    "clickhouse"
+  ],
+  "github": "https://github.com/ccfos/nightingale",
+  "license": "Apache-2.0",
+  "stars": 13590,
+  "language": "Go",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "whodb",
+  "url": "https://github.com/clidey/whodb",
+  "description": "Where data access meets operational intelligence",
+  "category": "databases-storage",
+  "tags": [
+    "ai-agent",
+    "data-catalog",
+    "data-governance",
+    "data-integration"
+  ],
+  "github": "https://github.com/clidey/whodb",
+  "license": "Apache-2.0",
+  "stars": 5084,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

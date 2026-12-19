@@ -1,0 +1,21 @@
+{
+  "name": "Rocketride Server",
+  "url": "https://github.com/rocketride-org/rocketride-server",
+  "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+  "category": "search-knowledge",
+  "tags": [
+    "agent-framework",
+    "agent-harness",
+    "agent-orchestration",
+    "agentic-ai"
+  ],
+  "github": "https://github.com/rocketride-org/rocketride-server",
+  "license": "MIT",
+  "stars": 19836,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

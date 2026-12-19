@@ -1,0 +1,21 @@
+{
+  "name": "dembrandt",
+  "url": "https://github.com/dembrandt/dembrandt",
+  "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+  "category": "browser-web",
+  "tags": [
+    "agent-skills",
+    "ai-design",
+    "claude-code",
+    "cli"
+  ],
+  "github": "https://github.com/dembrandt/dembrandt",
+  "license": "MIT",
+  "stars": 4328,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Open Seo Mcp Claude Skills",
+  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-seo",
+    "ai-visibility",
+    "backlinks",
+    "claude"
+  ],
+  "github": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "license": "MIT",
+  "stars": 12764,
+  "language": "Shell",
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

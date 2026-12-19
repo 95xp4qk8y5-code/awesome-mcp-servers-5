@@ -1,0 +1,21 @@
+{
+  "name": "MobileBuildMCP",
+  "url": "https://github.com/getsentry/MobileBuildMCP",
+  "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+  "category": "cloud-devops",
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "model-context-protocol-s"
+  ],
+  "github": "https://github.com/getsentry/MobileBuildMCP",
+  "license": "MIT",
+  "stars": 6670,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

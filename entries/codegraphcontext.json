@@ -1,0 +1,21 @@
+{
+  "name": "CodeGraphContext",
+  "url": "https://github.com/CodeGraphContext/CodeGraphContext",
+  "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+  "category": "databases-storage",
+  "tags": [
+    "codegraph",
+    "codegraphcontext",
+    "hacktoberfest2025",
+    "relate"
+  ],
+  "github": "https://github.com/CodeGraphContext/CodeGraphContext",
+  "license": "MIT",
+  "stars": 4496,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

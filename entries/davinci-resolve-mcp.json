@@ -1,0 +1,21 @@
+{
+  "name": "Davinci Resolve Mcp",
+  "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "description": "MCP server integration for DaVinci Resolve Studio",
+  "category": "other",
+  "tags": [
+    "blackmagic",
+    "blackmagic-design",
+    "blackmagicdesign",
+    "davinci-resolve"
+  ],
+  "github": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "license": "MIT",
+  "stars": 4872,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

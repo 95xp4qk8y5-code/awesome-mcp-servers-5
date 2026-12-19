@@ -1,0 +1,21 @@
+{
+  "name": "btrace",
+  "url": "https://github.com/btraceio/btrace",
+  "description": "Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.",
+  "category": "developer-tools",
+  "tags": [
+    "btrace",
+    "bytecode-instrumentation",
+    "diagnostics",
+    "dtrace"
+  ],
+  "github": "https://github.com/btraceio/btrace",
+  "license": "Apache-2.0",
+  "stars": 6000,
+  "language": "Java",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

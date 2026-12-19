@@ -1,0 +1,21 @@
+{
+  "name": "trigger.dev",
+  "url": "https://github.com/triggerdotdev/trigger.dev",
+  "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+  "category": "clients-sdks",
+  "tags": [
+    "ai",
+    "ai-agent-framework",
+    "ai-agents",
+    "automation"
+  ],
+  "github": "https://github.com/triggerdotdev/trigger.dev",
+  "license": "Apache-2.0",
+  "stars": 16982,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

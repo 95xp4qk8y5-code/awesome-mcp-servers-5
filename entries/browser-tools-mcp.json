@@ -1,0 +1,21 @@
+{
+  "name": "Browser Tools Mcp",
+  "url": "https://github.com/AgentDeskAI/browser-tools-mcp",
+  "description": "Monitor browser logs directly from Cursor and other MCP compatible IDEs.",
+  "category": "browser-web",
+  "tags": [
+    "ai",
+    "anthropic",
+    "cursor",
+    "mcp"
+  ],
+  "github": "https://github.com/AgentDeskAI/browser-tools-mcp",
+  "license": "MIT",
+  "stars": 7349,
+  "language": "TypeScript",
+  "pushed_at": "2026-10-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "category": "databases-storage",
+  "tags": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs"
+  ],
+  "github": "https://github.com/ArnasDon/wacrm",
+  "license": "MIT",
+  "stars": 4999,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

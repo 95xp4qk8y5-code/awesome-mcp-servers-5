@@ -1,0 +1,20 @@
+{
+  "name": "wigolo",
+  "url": "https://github.com/KnockOutEZ/wigolo",
+  "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+  "category": "browser-web",
+  "tags": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "claude"
+  ],
+  "github": "https://github.com/KnockOutEZ/wigolo",
+  "stars": 5721,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

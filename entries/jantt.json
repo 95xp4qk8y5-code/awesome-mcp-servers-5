@@ -1,0 +1,21 @@
+{
+  "name": "Jantt",
+  "url": "https://github.com/AhmadHassan-BTed/Jantt",
+  "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in...",
+  "category": "developer-tools",
+  "tags": [
+    "ai-gantt-chart",
+    "ai-tools",
+    "critical-path",
+    "data-visualization"
+  ],
+  "github": "https://github.com/AhmadHassan-BTed/Jantt",
+  "license": "MIT",
+  "stars": 6227,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

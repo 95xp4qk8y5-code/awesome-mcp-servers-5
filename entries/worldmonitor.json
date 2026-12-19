@@ -1,0 +1,21 @@
+{
+  "name": "worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "category": "clients-sdks",
+  "tags": [
+    "agent",
+    "ai",
+    "dashboard",
+    "gemini-cli-extension"
+  ],
+  "github": "https://github.com/koala73/worldmonitor",
+  "license": "AGPL-3.0",
+  "stars": 95647,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

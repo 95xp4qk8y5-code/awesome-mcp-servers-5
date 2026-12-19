@@ -1,0 +1,21 @@
+{
+  "name": "Mcp Atlassian",
+  "url": "https://github.com/sooperset/mcp-atlassian",
+  "description": "MCP server for Atlassian tools (Confluence, Jira)",
+  "category": "productivity-apps",
+  "tags": [
+    "atlassian",
+    "confluence",
+    "jira",
+    "mcp"
+  ],
+  "github": "https://github.com/sooperset/mcp-atlassian",
+  "license": "MIT",
+  "stars": 6228,
+  "language": "Python",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "JobSpy",
+  "url": "https://github.com/speedyapply/JobSpy",
+  "description": "Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt & BDJobs",
+  "category": "browser-web",
+  "tags": [
+    "bayt",
+    "bdjobs",
+    "cli",
+    "glassdoor"
+  ],
+  "github": "https://github.com/speedyapply/JobSpy",
+  "license": "MIT",
+  "stars": 5097,
+  "language": "Python",
+  "pushed_at": "2026-11-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Python Sdk",
+  "url": "https://github.com/modelcontextprotocol/python-sdk",
+  "description": "The official Python SDK for Model Context Protocol servers and clients",
+  "category": "clients-sdks",
+  "tags": [
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "python"
+  ],
+  "github": "https://github.com/modelcontextprotocol/python-sdk",
+  "license": "MIT",
+  "stars": 25199,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

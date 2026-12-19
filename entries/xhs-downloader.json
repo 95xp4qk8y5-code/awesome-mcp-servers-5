@@ -1,0 +1,21 @@
+{
+  "name": "XHS Downloader",
+  "url": "https://github.com/JoeanAmier/XHS-Downloader",
+  "description": "小红书（XiaoHongShu、RedNote）链接提取/作品采集工具",
+  "category": "databases-storage",
+  "tags": [
+    "api",
+    "docker",
+    "downloader",
+    "fastapi"
+  ],
+  "github": "https://github.com/JoeanAmier/XHS-Downloader",
+  "license": "GPL-3.0",
+  "stars": 13693,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "semble",
+  "url": "https://github.com/MinishLab/semble",
+  "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
+  "category": "search-knowledge",
+  "tags": [
+    "agents",
+    "code-search",
+    "embeddings",
+    "mcp"
+  ],
+  "github": "https://github.com/MinishLab/semble",
+  "license": "MIT",
+  "stars": 6576,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Ida Pro Mcp",
+  "url": "https://github.com/mrexodia/ida-pro-mcp",
+  "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
+  "category": "other",
+  "tags": [
+    "ai",
+    "aiagent",
+    "binary-analysis",
+    "ida-plugin"
+  ],
+  "github": "https://github.com/mrexodia/ida-pro-mcp",
+  "license": "MIT",
+  "stars": 13804,
+  "language": "Python",
+  "pushed_at": "2026-12-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

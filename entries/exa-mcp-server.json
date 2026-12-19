@@ -1,0 +1,21 @@
+{
+  "name": "Exa Mcp Server",
+  "url": "https://github.com/exa-labs/exa-mcp-server",
+  "description": "Exa MCP for web search and web crawling!",
+  "category": "browser-web",
+  "tags": [
+    "code-search",
+    "codesearch",
+    "crawling",
+    "mcp"
+  ],
+  "github": "https://github.com/exa-labs/exa-mcp-server",
+  "license": "MIT",
+  "stars": 5352,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

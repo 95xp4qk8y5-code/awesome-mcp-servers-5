@@ -1,0 +1,20 @@
+{
+  "name": "n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "category": "remote-mcp",
+  "tags": [
+    "ai",
+    "apis",
+    "automation",
+    "cli"
+  ],
+  "github": "https://github.com/n8n-io/n8n",
+  "stars": 214633,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

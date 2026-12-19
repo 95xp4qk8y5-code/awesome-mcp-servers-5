@@ -1,0 +1,20 @@
+{
+  "name": "Typescript Sdk",
+  "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+  "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+  "category": "clients-sdks",
+  "tags": [
+    "mcp",
+    "mcp-client",
+    "mcp-server",
+    "typescript"
+  ],
+  "github": "https://github.com/modelcontextprotocol/typescript-sdk",
+  "stars": 13943,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "OpenMetadata",
+  "url": "https://github.com/open-metadata/OpenMetadata",
+  "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+  "category": "developer-tools",
+  "tags": [
+    "context",
+    "context-layer",
+    "data-catalog",
+    "data-collaboration"
+  ],
+  "github": "https://github.com/open-metadata/OpenMetadata",
+  "license": "Apache-2.0",
+  "stars": 16116,
+  "language": "Java",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

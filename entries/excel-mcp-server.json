@@ -1,0 +1,21 @@
+{
+  "name": "Excel Mcp Server",
+  "url": "https://github.com/haris-musa/excel-mcp-server",
+  "description": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.",
+  "category": "productivity-apps",
+  "tags": [
+    "ai",
+    "automation",
+    "charts",
+    "claude"
+  ],
+  "github": "https://github.com/haris-musa/excel-mcp-server",
+  "license": "MIT",
+  "stars": 4428,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

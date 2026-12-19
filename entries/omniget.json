@@ -1,0 +1,21 @@
+{
+  "name": "omniget",
+  "url": "https://github.com/tonhowtf/omniget",
+  "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser...",
+  "category": "browser-web",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "course-downloader"
+  ],
+  "github": "https://github.com/tonhowtf/omniget",
+  "license": "GPL-3.0",
+  "stars": 15005,
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Godot Ai",
+  "url": "https://github.com/hi-godot/godot-ai",
+  "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
+  "category": "other",
+  "tags": [
+    "ai",
+    "game-development",
+    "godot",
+    "godot-plugin"
+  ],
+  "github": "https://github.com/hi-godot/godot-ai",
+  "license": "MIT",
+  "stars": 4197,
+  "language": "GDScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

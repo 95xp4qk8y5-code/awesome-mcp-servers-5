@@ -1,0 +1,21 @@
+{
+  "name": "Ghidra Mcp",
+  "url": "https://github.com/bethington/ghidra-mcp",
+  "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+  "category": "cloud-devops",
+  "tags": [
+    "ai",
+    "binary-analysis",
+    "ghidra",
+    "ghidra-extension"
+  ],
+  "github": "https://github.com/bethington/ghidra-mcp",
+  "license": "Apache-2.0",
+  "stars": 6525,
+  "language": "Java",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

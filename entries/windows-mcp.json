@@ -1,0 +1,21 @@
+{
+  "name": "Windows MCP",
+  "url": "https://github.com/CursorTouch/Windows-MCP",
+  "description": "MCP Server for Computer Use in Windows",
+  "category": "other",
+  "tags": [
+    "ai",
+    "desktop",
+    "mcp",
+    "tools"
+  ],
+  "github": "https://github.com/CursorTouch/Windows-MCP",
+  "license": "MIT",
+  "stars": 13073,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

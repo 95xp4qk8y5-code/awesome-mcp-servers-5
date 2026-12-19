@@ -1,0 +1,21 @@
+{
+  "name": "Mcp Server Chart",
+  "url": "https://github.com/antvis/mcp-server-chart",
+  "description": "A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis.",
+  "category": "other",
+  "tags": [
+    "antv",
+    "llm",
+    "mcp",
+    "mcp-server"
+  ],
+  "github": "https://github.com/antvis/mcp-server-chart",
+  "license": "MIT",
+  "stars": 4445,
+  "language": "TypeScript",
+  "pushed_at": "2026-08-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

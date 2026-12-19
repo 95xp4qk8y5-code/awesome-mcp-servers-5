@@ -1,0 +1,21 @@
+{
+  "name": "QuantDinger",
+  "url": "https://github.com/OpenByteInc/QuantDinger",
+  "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and...",
+  "category": "search-knowledge",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "backtesting",
+    "crypto"
+  ],
+  "github": "https://github.com/OpenByteInc/QuantDinger",
+  "license": "Apache-2.0",
+  "stars": 14515,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

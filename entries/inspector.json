@@ -1,0 +1,20 @@
+{
+  "name": "inspector",
+  "url": "https://github.com/modelcontextprotocol/inspector",
+  "description": "Deterministic testing tools for MCP servers",
+  "category": "browser-web",
+  "tags": [
+    "cli",
+    "debug",
+    "mcp",
+    "tool"
+  ],
+  "github": "https://github.com/modelcontextprotocol/inspector",
+  "stars": 11523,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

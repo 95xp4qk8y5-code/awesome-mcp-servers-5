@@ -1,0 +1,21 @@
+{
+  "name": "Auto Claude Code Research In Sleep",
+  "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "description": "ARIS ️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code,...",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-research",
+    "ai-tools",
+    "aris",
+    "autonomous-agent"
+  ],
+  "github": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "license": "MIT",
+  "stars": 21059,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

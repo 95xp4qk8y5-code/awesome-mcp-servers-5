@@ -1,0 +1,21 @@
+{
+  "name": "massCode",
+  "url": "https://github.com/massCodeIO/massCode",
+  "description": "Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-assistant",
+    "api-client",
+    "bruno-alternative",
+    "claude-code"
+  ],
+  "github": "https://github.com/massCodeIO/massCode",
+  "license": "AGPL-3.0",
+  "stars": 7131,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

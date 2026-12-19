@@ -1,0 +1,21 @@
+{
+  "name": "mcp",
+  "url": "https://github.com/awslabs/mcp",
+  "description": "Open source MCP Servers for AWS",
+  "category": "cloud-devops",
+  "tags": [
+    "aws",
+    "mcp",
+    "mcp-client",
+    "mcp-clients"
+  ],
+  "github": "https://github.com/awslabs/mcp",
+  "license": "Apache-2.0",
+  "stars": 10040,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

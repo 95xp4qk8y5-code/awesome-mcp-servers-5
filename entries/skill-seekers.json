@@ -1,0 +1,21 @@
+{
+  "name": "Skill Seekers",
+  "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+  "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+  "category": "browser-web",
+  "tags": [
+    "ai-tools",
+    "ast-parser",
+    "automation",
+    "claude-ai"
+  ],
+  "github": "https://github.com/yusufkaraaslan/Skill_Seekers",
+  "license": "MIT",
+  "stars": 15527,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

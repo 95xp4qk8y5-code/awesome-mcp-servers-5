@@ -1,0 +1,21 @@
+{
+  "name": "Peekaboo",
+  "url": "https://github.com/openclaw/Peekaboo",
+  "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
+  "category": "remote-mcp",
+  "tags": [
+    "ai",
+    "macos",
+    "mcp",
+    "screenshots"
+  ],
+  "github": "https://github.com/openclaw/Peekaboo",
+  "license": "MIT",
+  "stars": 5643,
+  "language": "Swift",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

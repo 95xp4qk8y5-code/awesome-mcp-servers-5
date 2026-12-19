@@ -1,0 +1,21 @@
+{
+  "name": "Firecrawl Mcp Server",
+  "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
+  "category": "browser-web",
+  "tags": [
+    "batch-processing",
+    "claude",
+    "content-extraction",
+    "data-collection"
+  ],
+  "github": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "license": "MIT",
+  "stars": 8097,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

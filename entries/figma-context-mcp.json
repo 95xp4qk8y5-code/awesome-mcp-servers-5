@@ -1,0 +1,21 @@
+{
+  "name": "Figma Context MCP",
+  "url": "https://github.com/GLips/Figma-Context-MCP",
+  "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+  "category": "productivity-apps",
+  "tags": [
+    "ai",
+    "cursor",
+    "figma",
+    "mcp"
+  ],
+  "github": "https://github.com/GLips/Figma-Context-MCP",
+  "license": "MIT",
+  "stars": 16459,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

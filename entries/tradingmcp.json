@@ -1,0 +1,21 @@
+{
+  "name": "tradingmcp",
+  "url": "https://github.com/atilaahmettaner/tradingmcp",
+  "description": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted...",
+  "category": "remote-mcp",
+  "tags": [
+    "claude-desktop",
+    "cryptocurrency",
+    "market-data",
+    "mcp-server"
+  ],
+  "github": "https://github.com/atilaahmettaner/tradingmcp",
+  "license": "MIT",
+  "stars": 5417,
+  "language": "Python",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

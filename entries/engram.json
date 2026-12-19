@@ -1,0 +1,18 @@
+{
+  "name": "engram",
+  "url": "https://github.com/Gentleman-Programming/engram",
+  "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+  "category": "databases-storage",
+  "tags": [
+    "gentle-shell-package"
+  ],
+  "github": "https://github.com/Gentleman-Programming/engram",
+  "license": "MIT",
+  "stars": 8620,
+  "language": "Go",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

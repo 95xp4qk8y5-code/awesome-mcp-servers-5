@@ -1,0 +1,15 @@
+{
+  "name": "Mcp Obsidian",
+  "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+  "description": "MCP server that interacts with Obsidian via the Obsidian rest API community plugin",
+  "category": "productivity-apps",
+  "github": "https://github.com/MarkusPfundstein/mcp-obsidian",
+  "license": "MIT",
+  "stars": 4589,
+  "language": "Python",
+  "pushed_at": "2026-08-31",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

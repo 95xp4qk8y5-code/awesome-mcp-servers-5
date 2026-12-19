@@ -1,0 +1,21 @@
+{
+  "name": "waha",
+  "url": "https://github.com/devlikeapro/waha",
+  "description": "WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!",
+  "category": "browser-web",
+  "tags": [
+    "ai-bot",
+    "bot",
+    "http-api",
+    "mcp"
+  ],
+  "github": "https://github.com/devlikeapro/waha",
+  "license": "Apache-2.0",
+  "stars": 8119,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

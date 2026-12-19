@@ -1,0 +1,21 @@
+{
+  "name": "Code Graph Rag",
+  "url": "https://github.com/vitali87/code-graph-rag",
+  "description": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
+  "category": "databases-storage",
+  "tags": [
+    "ai",
+    "ast",
+    "claude-code",
+    "code-analysis"
+  ],
+  "github": "https://github.com/vitali87/code-graph-rag",
+  "license": "MIT",
+  "stars": 5488,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "MaxKB",
+  "url": "https://github.com/1Panel-dev/MaxKB",
+  "description": "MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。",
+  "category": "search-knowledge",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "chatbot",
+    "knowledgebase"
+  ],
+  "github": "https://github.com/1Panel-dev/MaxKB",
+  "license": "GPL-3.0",
+  "stars": 23428,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

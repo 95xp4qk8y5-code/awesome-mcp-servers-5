@@ -1,0 +1,21 @@
+{
+  "name": "fastmcp",
+  "url": "https://github.com/PrefectHQ/fastmcp",
+  "description": "The fast, Pythonic way to build MCP servers and clients.",
+  "category": "clients-sdks",
+  "tags": [
+    "agents",
+    "fastmcp",
+    "llms",
+    "mcp"
+  ],
+  "github": "https://github.com/PrefectHQ/fastmcp",
+  "license": "Apache-2.0",
+  "stars": 29057,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

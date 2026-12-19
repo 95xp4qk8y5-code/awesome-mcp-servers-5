@@ -1,0 +1,19 @@
+{
+  "name": "Marketing Engineering Skills",
+  "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http...",
+  "category": "developer-tools",
+  "tags": [
+    "ai-visibility",
+    "claude-code",
+    "claude-desktop",
+    "claude-marketing-skills"
+  ],
+  "github": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "stars": 9902,
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

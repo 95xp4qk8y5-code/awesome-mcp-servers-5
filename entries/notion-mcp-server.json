@@ -1,0 +1,15 @@
+{
+  "name": "Notion Mcp Server",
+  "url": "https://github.com/makenotion/notion-mcp-server",
+  "description": "Official Notion MCP Server",
+  "category": "productivity-apps",
+  "github": "https://github.com/makenotion/notion-mcp-server",
+  "license": "MIT",
+  "stars": 4756,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

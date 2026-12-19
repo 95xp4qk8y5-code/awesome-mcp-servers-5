@@ -1,0 +1,21 @@
+{
+  "name": "nuclear",
+  "url": "https://github.com/nukeop/nuclear",
+  "description": "Streaming music player that finds free music for you",
+  "category": "cloud-devops",
+  "tags": [
+    "desktop-app",
+    "linux",
+    "mac",
+    "mcp"
+  ],
+  "github": "https://github.com/nukeop/nuclear",
+  "license": "AGPL-3.0",
+  "stars": 19187,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

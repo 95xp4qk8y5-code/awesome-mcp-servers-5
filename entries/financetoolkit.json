@@ -1,0 +1,21 @@
+{
+  "name": "FinanceToolkit",
+  "url": "https://github.com/JerBouma/FinanceToolkit",
+  "description": "Transparent and Efficient Financial Analysis",
+  "category": "developer-tools",
+  "tags": [
+    "algorithmic-trading",
+    "equities",
+    "factor-analysis",
+    "finance"
+  ],
+  "github": "https://github.com/JerBouma/FinanceToolkit",
+  "license": "MIT",
+  "stars": 5642,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

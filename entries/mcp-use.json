@@ -1,0 +1,21 @@
+{
+  "name": "Mcp Use",
+  "url": "https://github.com/mcp-use/mcp-use",
+  "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+  "category": "remote-mcp",
+  "tags": [
+    "agent-plugins",
+    "agentic-framework",
+    "ai",
+    "apps-sdk"
+  ],
+  "github": "https://github.com/mcp-use/mcp-use",
+  "license": "MIT",
+  "stars": 11080,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

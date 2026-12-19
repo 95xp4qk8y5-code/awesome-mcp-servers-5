@@ -1,0 +1,21 @@
+{
+  "name": "osaurus",
+  "url": "https://github.com/osaurus-ai/osaurus",
+  "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+  "category": "search-knowledge",
+  "tags": [
+    "anthropic",
+    "apple-foundation-models",
+    "apple-intelligence",
+    "apple-neural-engine"
+  ],
+  "github": "https://github.com/osaurus-ai/osaurus",
+  "license": "MIT",
+  "stars": 8319,
+  "language": "Swift",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

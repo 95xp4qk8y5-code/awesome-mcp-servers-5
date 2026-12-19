@@ -1,0 +1,21 @@
+{
+  "name": "bla",
+  "url": "https://github.com/qybaihe/bla",
+  "description": "️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering...",
+  "category": "databases-storage",
+  "tags": [
+    "adversarial-ai",
+    "ai-security",
+    "android-security",
+    "binary-protection"
+  ],
+  "github": "https://github.com/qybaihe/bla",
+  "license": "MIT",
+  "stars": 9002,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "xerj",
+  "url": "https://github.com/xerj-org/xerj",
+  "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG....",
+  "category": "databases-storage",
+  "tags": [
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code"
+  ],
+  "github": "https://github.com/xerj-org/xerj",
+  "license": "Apache-2.0",
+  "stars": 27565,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

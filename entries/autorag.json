@@ -1,0 +1,21 @@
+{
+  "name": "AutoRAG",
+  "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "description": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.",
+  "category": "search-knowledge",
+  "tags": [
+    "agentic-rag",
+    "ai-agents",
+    "claude-code",
+    "document-parser"
+  ],
+  "github": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "license": "Apache-2.0",
+  "stars": 6391,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

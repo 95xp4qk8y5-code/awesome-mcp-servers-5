@@ -1,0 +1,21 @@
+{
+  "name": "repowise",
+  "url": "https://github.com/repowise-dev/repowise",
+  "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+  "category": "search-knowledge",
+  "tags": [
+    "agentic-coding",
+    "claude-code",
+    "code-complexity",
+    "code-health"
+  ],
+  "github": "https://github.com/repowise-dev/repowise",
+  "license": "AGPL-3.0",
+  "stars": 8639,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

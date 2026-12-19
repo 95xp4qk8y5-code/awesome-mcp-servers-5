@@ -1,0 +1,21 @@
+{
+  "name": "hyperresearch",
+  "url": "https://github.com/jordan-gibbs/hyperresearch",
+  "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
+  "category": "browser-web",
+  "tags": [
+    "agents",
+    "agentskills",
+    "citations",
+    "claude-code"
+  ],
+  "github": "https://github.com/jordan-gibbs/hyperresearch",
+  "license": "MIT",
+  "stars": 5360,
+  "language": "Python",
+  "pushed_at": "2026-12-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

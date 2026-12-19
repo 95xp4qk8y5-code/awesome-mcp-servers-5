@@ -1,0 +1,21 @@
+{
+  "name": "AiSOC",
+  "url": "https://github.com/beenuar/AiSOC",
+  "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed....",
+  "category": "remote-mcp",
+  "tags": [
+    "agentic-ai",
+    "ai-security",
+    "alert-triage",
+    "blue-team"
+  ],
+  "github": "https://github.com/beenuar/AiSOC",
+  "license": "AGPL-3.0",
+  "stars": 9158,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

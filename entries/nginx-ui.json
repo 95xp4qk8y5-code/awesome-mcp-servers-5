@@ -1,0 +1,21 @@
+{
+  "name": "Nginx Ui",
+  "url": "https://github.com/0xJacky/nginx-ui",
+  "description": "Yet another WebUI for Nginx",
+  "category": "cloud-devops",
+  "tags": [
+    "code-completion",
+    "copilot",
+    "cron",
+    "docker"
+  ],
+  "github": "https://github.com/0xJacky/nginx-ui",
+  "license": "AGPL-3.0",
+  "stars": 11969,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

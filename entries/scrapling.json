@@ -1,0 +1,21 @@
+{
+  "name": "Scrapling",
+  "url": "https://github.com/D4Vinci/Scrapling",
+  "description": "️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks:...",
+  "category": "browser-web",
+  "tags": [
+    "ai",
+    "ai-scraping",
+    "automation",
+    "crawler"
+  ],
+  "github": "https://github.com/D4Vinci/Scrapling",
+  "license": "BSD-3-Clause",
+  "stars": 109909,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

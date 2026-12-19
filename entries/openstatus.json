@@ -1,0 +1,21 @@
+{
+  "name": "openstatus",
+  "url": "https://github.com/openstatusHQ/openstatus",
+  "description": "Open-source status page, incident response and uptime monitoring",
+  "category": "cloud-devops",
+  "tags": [
+    "alerting",
+    "incident-management",
+    "mcp",
+    "mcp-server"
+  ],
+  "github": "https://github.com/openstatusHQ/openstatus",
+  "license": "AGPL-3.0",
+  "stars": 9322,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Webiny Js",
+  "url": "https://github.com/webiny/webiny-js",
+  "description": "Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers...",
+  "category": "databases-storage",
+  "tags": [
+    "ai-assisted-development",
+    "aws",
+    "aws-lambda",
+    "cms"
+  ],
+  "github": "https://github.com/webiny/webiny-js",
+  "stars": 8055,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

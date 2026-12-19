@@ -1,0 +1,21 @@
+{
+  "name": "mosint",
+  "url": "https://github.com/alpkeskin/mosint",
+  "description": "Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.",
+  "category": "search-knowledge",
+  "tags": [
+    "ai-agents",
+    "cybersecurity",
+    "data-breach",
+    "email"
+  ],
+  "github": "https://github.com/alpkeskin/mosint",
+  "license": "MIT",
+  "stars": 6125,
+  "language": "Go",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "dbhub",
+  "url": "https://github.com/bytebase/dbhub",
+  "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.",
+  "category": "databases-storage",
+  "tags": [
+    "agents",
+    "ai",
+    "claude",
+    "claude-ai"
+  ],
+  "github": "https://github.com/bytebase/dbhub",
+  "license": "MIT",
+  "stars": 4163,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
