@@ -1,0 +1,17 @@
+{
+  "name": "awesome-directory-mcp",
+  "url": "https://github.com/buttercannfly/awesome-directory-mcp",
+  "description": "MCP server to search 1,120+ live-verified open-source projects across 11 CI-curated awesome directories and pre-flight check submission eligibility.",
+  "category": "search-knowledge",
+  "tags": ["mcp", "directory", "search"],
+  "github": "https://github.com/buttercannfly/awesome-directory-mcp",
+  "license": "MIT",
+  "stars": 0,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "affiliation": true,
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-19"
+}

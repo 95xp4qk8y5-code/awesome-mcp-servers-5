@@ -1,14 +1,16 @@
 # 🔌 Awesome MCP Servers
 
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.1-4f46e5?style=flat-square)](./AGENTS.md)
-[![CI Curation](https://img.shields.io/badge/CI-automated%20quality%20checks-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-145-0284c7?style=flat-square)](./index.json)
+[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
+[![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
+[![Entries](https://img.shields.io/badge/entries-146-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
 > Curated directory of Model Context Protocol (MCP) servers with automated CI quality checks (live URL, non-archived repo, active maintenance) and fast auto-merge for humans and AI agents.
 
+**Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+**Catalog Health:** **146** live-verified entries · **146** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -21,6 +23,7 @@ Instead of letting valid submissions sit in months-long manual PR queues, every 
 | Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
 | Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
 | Active Maintenance | Pushed within last **180 days** |
+| MCP Domain Check | GitHub repos must contain real code/manifests (not README-only) and clear MCP signals (`mcp`, `modelcontextprotocol`, `fastmcp`, or `mcp.json`/`server.json`) |
 | Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
 | Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
 | Project Star Minimum | **None** — new open-source tools are welcome |
@@ -75,7 +78,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 | `browser-web` | Browser &amp; Web Automation | 30 |
 | `developer-tools` | Developer Tools &amp; Code | 17 |
 | `databases-storage` | Databases &amp; Storage | 19 |
-| `search-knowledge` | Search, RAG &amp; Knowledge | 22 |
+| `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 6 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
 | `remote-mcp` | Remote &amp; Hosted MCP Servers | 8 |
@@ -89,7 +92,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Browser & Web Automation](#browser-web-automation) (30)
 - [Developer Tools & Code](#developer-tools-code) (17)
 - [Databases & Storage](#databases-storage) (19)
-- [Search, RAG & Knowledge](#search-rag-knowledge) (22)
+- [Search, RAG & Knowledge](#search-rag-knowledge) (23)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (6)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
 - [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (8)
@@ -201,6 +204,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Zotero Mcp](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more. — `★6.5k` · `Python` · `MIT` · `#ai-agent` `#chatgpt` `#claude`
 - [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) — Give your AI agent eyes for your files, emails &amp; chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker. — `★6.4k` · `TypeScript` · `Apache-2.0` · `#agentic-rag` `#ai-agents` `#claude-code`
 - [mosint](https://github.com/alpkeskin/mosint) — Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego. — `★6.1k` · `Go` · `MIT` · `#ai-agents` `#cybersecurity` `#data-breach`
+- [awesome-directory-mcp](https://github.com/buttercannfly/awesome-directory-mcp) — MCP server to search 1,120+ live-verified open-source projects across 11 CI-curated awesome directories and pre-flight check submission eligibility. — `★0` · `JavaScript` · `MIT` · `#mcp` `#directory` `#search`
 
 ### Productivity & SaaS Integrations
 
@@ -289,4 +293,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **145** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **146** · Updated: 2026-12-19_
