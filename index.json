@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 146,
+  "entry_count": 147,
   "updated_at": "2026-12-20",
   "entries": [
     {
@@ -3228,6 +3228,30 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "sealedin-mcp",
+      "name": "SealedIn MCP",
+      "url": "https://sealedin.ai/mcp",
+      "description": "Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid.",
+      "category": "remote-mcp",
+      "tags": [
+        "privacy",
+        "no-registration",
+        "uncensored",
+        "abliterated",
+        "mcp"
+      ],
+      "github": "https://github.com/sealedin/sealedin.github.io",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "yochabar",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-20",
+      "pushed_at": "2026-12-19",
+      "stars": 0,
+      "language": "HTML"
     }
   ]
 }

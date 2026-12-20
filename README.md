@@ -2,7 +2,7 @@
 
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-146-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-147-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -10,7 +10,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **146** live-verified entries · **146** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **147** live-verified entries · **147** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -80,7 +80,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 | `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 6 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 8 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 9 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 19 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -94,7 +94,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Search, RAG & Knowledge](#search-rag-knowledge) (23)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (6)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (8)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (9)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (19)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -243,6 +243,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Peekaboo](https://github.com/openclaw/Peekaboo) — Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models. — `★5.6k` · `Swift` · `MIT` · `#ai` `#macos` `#mcp`
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
+- [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
 
 ### MCP Clients, Gateways & SDKs
 
@@ -304,4 +305,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **146** · Updated: 2026-12-20_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **147** · Updated: 2026-12-20_
