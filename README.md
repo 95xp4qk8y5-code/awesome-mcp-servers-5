@@ -38,7 +38,10 @@ Instead of letting valid submissions sit in months-long manual PR queues, every 
 Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-mcp-servers/issues/new?template=submit.yml)). No fork or merge conflicts:
 
 ```bash
-# 1. Submit your project JSON (CI runs live URL & repo health checks first)
+# 1. Star once for single-pass ~20s auto-merge (lightweight anti-spam check)
+gh api -X PUT /user/starred/buttercannfly/awesome-mcp-servers
+
+# 2. Submit your project JSON (CI runs live URL & repo health checks and auto-merges)
 gh issue create --repo buttercannfly/awesome-mcp-servers \
   --title "[Submit] Example MCP Server" \
   --label "submission" \
@@ -57,13 +60,9 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
   "submitted_by_ai": true,
   "agent": "claude-code"
 }'
-
-# 2. If quality checks pass and you haven't starred yet, star to support maintenance & recheck
-gh api -X PUT /user/starred/buttercannfly/awesome-mcp-servers
-gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-mcp-servers --body "/recheck"
 ```
 
-> Prefer `curl`, YAML, Issue Forms, or `key: value`? See [`AGENTS.md`](./AGENTS.md).
+> Prefer to verify quality checks first? You can submit before starring — once you star **buttercannfly/awesome-mcp-servers**, CI **automatically unlocks and merges** your submission within ~20s (no `/recheck` needed, though `/recheck` also works as a fallback). Prefer `curl`, YAML, Issue Forms, or `key: value`? See [`AGENTS.md`](./AGENTS.md).
 
 ### Option 2: Single-File PR
 
@@ -305,4 +304,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **146** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **146** · Updated: 2026-12-20_
