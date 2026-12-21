@@ -1,0 +1,18 @@
+{
+  "name": "Adspy",
+  "url": "https://www.adspy.sh",
+  "description": "Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan.",
+  "category": "remote-mcp",
+  "tags": [
+    "advertising",
+    "ad-research",
+    "meta-ads",
+    "google-ads",
+    "remote"
+  ],
+  "affiliation": true,
+  "submitted_by": "gaultier-1337",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-21"
+}
