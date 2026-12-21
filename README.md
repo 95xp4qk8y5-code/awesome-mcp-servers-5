@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-151-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-152-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **151** live-verified entries · **150** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **152** live-verified entries · **151** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -82,7 +82,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
 | `remote-mcp` | Remote &amp; Hosted MCP Servers | 11 |
-| `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 19 |
+| `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
 ---
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
 - [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (11)
-- [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (19)
+- [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
 ---
@@ -271,6 +271,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [jscpd](https://github.com/kucherenko/jscpd) — Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents. — `★6.7k` · `Rust` · `MIT` · `#ai` `#cli` `#clones-detection`
 - [ouroboros](https://github.com/Q00/ouroboros) — Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro... — `★6.5k` · `Python` · `MIT` · `#agent-os` `#agentic-ai` `#ai-agent`
 - [Agy Fast](https://github.com/INK-Q/agy-fast) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. — `★6k` · `TypeScript` · `MIT` · `#ai-agent` `#ai-coding` `#antigravity`
+- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation. — `★1` · `Kotlin` · `MIT` · `#mcp` `#mcp-client` `#android`
 
 ### Other MCP Servers & Tools
 
@@ -310,4 +311,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **151** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **152** · Updated: 2026-12-21_

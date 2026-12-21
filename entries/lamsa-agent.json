@@ -1,0 +1,21 @@
+{
+  "name": "Lamsa Agent",
+  "url": "https://github.com/atr7a/Lamsa",
+  "description": "Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation.",
+  "category": "clients-sdks",
+  "tags": [
+    "mcp",
+    "mcp-client",
+    "android",
+    "kotlin"
+  ],
+  "github": "https://github.com/atr7a/Lamsa",
+  "license": "MIT",
+  "submitted_by": "atr7a",
+  "submitted_by_ai": true,
+  "agent": "gemini",
+  "added_at": "2026-12-21",
+  "pushed_at": "2026-12-20",
+  "stars": 1,
+  "language": "Kotlin"
+}
