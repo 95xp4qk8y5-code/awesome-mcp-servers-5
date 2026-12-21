@@ -1,0 +1,18 @@
+{
+  "name": "Health Vietnam",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "description": "Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "health",
+    "clinical",
+    "agent-skills"
+  ],
+  "github": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
