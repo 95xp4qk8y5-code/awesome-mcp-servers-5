@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-150-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-151-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **150** live-verified entries · **149** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **151** live-verified entries · **150** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -79,7 +79,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `developer-tools` | Developer Tools &amp; Code | 18 |
 | `databases-storage` | Databases &amp; Storage | 19 |
 | `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
-| `productivity-apps` | Productivity &amp; SaaS Integrations | 6 |
+| `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
 | `remote-mcp` | Remote &amp; Hosted MCP Servers | 11 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 19 |
@@ -93,7 +93,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Developer Tools & Code](#developer-tools-code) (18)
 - [Databases & Storage](#databases-storage) (19)
 - [Search, RAG & Knowledge](#search-rag-knowledge) (23)
-- [Productivity & SaaS Integrations](#productivity-saas-integrations) (6)
+- [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
 - [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (11)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (19)
@@ -215,6 +215,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Notion Mcp Server](https://github.com/makenotion/notion-mcp-server) — Official Notion MCP Server — `★4.8k` · `TypeScript` · `MIT`
 - [Mcp Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) — MCP server that interacts with Obsidian via the Obsidian rest API community plugin — `★4.6k` · `Python` · `MIT`
 - [Excel Mcp Server](https://github.com/haris-musa/excel-mcp-server) — Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required. — `★4.4k` · `Python` · `MIT` · `#ai` `#automation` `#charts`
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos`
 
 ### Cloud, DevOps & Infrastructure
 
@@ -309,4 +310,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **150** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **151** · Updated: 2026-12-21_
