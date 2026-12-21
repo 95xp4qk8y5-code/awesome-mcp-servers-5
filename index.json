@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 148,
+  "entry_count": 149,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -3206,6 +3206,30 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "description": "Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "finance",
+        "korean-stocks",
+        "dart",
+        "remote"
+      ],
+      "github": "https://github.com/na77tech-creator/aikstockdata",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "na77tech-creator",
+      "submitted_by_ai": true,
+      "agent": "muse",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-20",
+      "stars": 6,
+      "language": "JavaScript"
     },
     {
       "slug": "awesome-directory-mcp",
