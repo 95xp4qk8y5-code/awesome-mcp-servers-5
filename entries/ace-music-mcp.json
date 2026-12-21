@@ -1,0 +1,17 @@
+{
+  "name": "ACE Music MCP",
+  "url": "https://github.com/AceDataCloud/ACEMusicMCP",
+  "description": "Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "music",
+    "python",
+    "remote-mcp"
+  ],
+  "github": "https://github.com/AceDataCloud/ACEMusicMCP",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
