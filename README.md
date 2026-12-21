@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-153-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-154-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **153** live-verified entries · **151** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **154** live-verified entries · **152** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -81,7 +81,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 12 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 13 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -95,7 +95,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Search, RAG & Knowledge](#search-rag-knowledge) (23)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (12)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (13)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -247,6 +247,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
 - [Peeve](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user. — `#mcp` `#remote` `#customer-support`
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) — Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key. — `Proprietary` · `#mcp` `#remote-mcp` `#payments`
@@ -312,4 +313,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **153** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **154** · Updated: 2026-12-21_
