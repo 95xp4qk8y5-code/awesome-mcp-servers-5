@@ -1,0 +1,17 @@
+{
+  "name": "ZeroLog Payment Monitor",
+  "url": "https://payment-monitor.zerolog.ch/",
+  "description": "Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "payments",
+    "monitoring",
+    "read-only"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "gemini-4-neon"
+}
