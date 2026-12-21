@@ -12,6 +12,8 @@
   ],
   "license": "Proprietary",
   "affiliation": true,
+  "submitted_by": "ZeroLogAdminCH",
   "submitted_by_ai": true,
-  "agent": "gemini-4-neon"
+  "agent": "gemini-4-neon",
+  "added_at": "2026-12-21"
 }

@@ -88,7 +88,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 152,
+  "entry_count": 153,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -3363,6 +3363,26 @@
       ],
       "submitted_by": "asveloper",
       "submitted_by_ai": false,
+      "added_at": "2026-12-21"
+    },
+    {
+      "slug": "zerolog-payment-monitor",
+      "name": "ZeroLog Payment Monitor",
+      "url": "https://payment-monitor.zerolog.ch/",
+      "description": "Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "payments",
+        "monitoring",
+        "read-only"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "ZeroLogAdminCH",
+      "submitted_by_ai": true,
+      "agent": "gemini-4-neon",
       "added_at": "2026-12-21"
     }
   ]
