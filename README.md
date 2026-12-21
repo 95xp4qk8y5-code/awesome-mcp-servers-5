@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-156-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-157-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **156** live-verified entries · **153** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **157** live-verified entries · **154** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -77,12 +77,12 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health` · `2026-12-21`
+- [PlugMCP directory MCP](https://plugmcp.ai/directory-mcp) — MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client. — `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/plugmcp-ai/plugmcp-mcp) · `#mcp` `#directory` `#search` · `2026-12-21`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation. — `★1` · `Kotlin` · `MIT` · `#mcp` `#mcp-client` `#android` · `2026-12-21`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation` · `2026-12-21`
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos` · `2026-12-21`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `#advertising` `#ad-research` `#meta-ads` · `2026-12-21`
-- [Peeve](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user. — `#mcp` `#remote` `#customer-support` · `2026-12-21`
 
 ---
 
@@ -93,7 +93,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `browser-web` | Browser &amp; Web Automation | 30 |
 | `developer-tools` | Developer Tools &amp; Code | 18 |
 | `databases-storage` | Databases &amp; Storage | 19 |
-| `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
+| `search-knowledge` | Search, RAG &amp; Knowledge | 24 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
 | `remote-mcp` | Remote &amp; Hosted MCP Servers | 15 |
@@ -107,7 +107,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Browser & Web Automation](#browser-web-automation) (30)
 - [Developer Tools & Code](#developer-tools-code) (18)
 - [Databases & Storage](#databases-storage) (19)
-- [Search, RAG & Knowledge](#search-rag-knowledge) (23)
+- [Search, RAG & Knowledge](#search-rag-knowledge) (24)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
 - [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (15)
@@ -220,6 +220,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Zotero Mcp](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more. — `★6.5k` · `Python` · `MIT` · `#ai-agent` `#chatgpt` `#claude`
 - [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) — Give your AI agent eyes for your files, emails &amp; chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker. — `★6.4k` · `TypeScript` · `Apache-2.0` · `#agentic-rag` `#ai-agents` `#claude-code`
 - [mosint](https://github.com/alpkeskin/mosint) — Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego. — `★6.1k` · `Go` · `MIT` · `#ai-agents` `#cybersecurity` `#data-breach`
+- [PlugMCP directory MCP](https://plugmcp.ai/directory-mcp) — MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client. — `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/plugmcp-ai/plugmcp-mcp) · `#mcp` `#directory` `#search`
 - [awesome-directory-mcp](https://github.com/buttercannfly/awesome-directory-mcp) — MCP server to search 1,120+ live-verified open-source projects across 11 CI-curated awesome directories and pre-flight check submission eligibility. — `★0` · `JavaScript` · `MIT` · `#mcp` `#directory` `#search`
 
 ### Productivity & SaaS Integrations
@@ -330,4 +331,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **156** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **157** · Updated: 2026-12-21_
