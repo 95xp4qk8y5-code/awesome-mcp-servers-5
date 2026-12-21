@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-158-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-159-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **158** live-verified entries · **154** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **159** live-verified entries · **155** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -82,7 +82,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation. — `★1` · `Kotlin` · `MIT` · `#mcp` `#mcp-client` `#android` · `2026-12-21`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation` · `2026-12-21`
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos` · `2026-12-21`
-- [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `#advertising` `#ad-research` `#meta-ads` · `2026-12-21`
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents` · `2026-12-21`
 
 ---
 
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `search-knowledge` | Search, RAG &amp; Knowledge | 24 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 16 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 17 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -110,7 +110,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Search, RAG & Knowledge](#search-rag-knowledge) (24)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (16)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (17)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -266,6 +266,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `#advertising` `#ad-research` `#meta-ads`
 - [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) — Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required. — `#mcp` `#creators` `#newsletters`
 - [Peeve](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user. — `#mcp` `#remote` `#customer-support`
@@ -332,4 +333,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **158** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **159** · Updated: 2026-12-21_
