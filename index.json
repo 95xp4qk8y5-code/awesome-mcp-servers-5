@@ -89,7 +89,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 155,
+  "entry_count": 156,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -3257,6 +3257,29 @@
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-14",
       "stars": 6
+    },
+    {
+      "slug": "ace-music-mcp",
+      "name": "ACE Music MCP",
+      "url": "https://github.com/AceDataCloud/ACEMusicMCP",
+      "description": "Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "music",
+        "python",
+        "remote-mcp"
+      ],
+      "github": "https://github.com/AceDataCloud/AceMusicMCP",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "acedatacloud-dev",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-15",
+      "stars": 1,
+      "language": "Python"
     },
     {
       "slug": "lamsa-agent",
