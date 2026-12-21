@@ -88,7 +88,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 149,
+  "entry_count": 150,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -3255,6 +3255,29 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "neomundi-measurement-mcp",
+      "name": "NeoMundi Measurement MCP",
+      "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "description": "Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "observability",
+        "evaluation",
+        "stdio"
+      ],
+      "github": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Neomundi-Labs",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-14",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "sealedin-mcp",

@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-149-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-150-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **149** live-verified entries · **148** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **150** live-verified entries · **149** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -82,7 +82,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | Category ID | Title | Entries |
 | --- | --- | ---: |
 | `browser-web` | Browser &amp; Web Automation | 30 |
-| `developer-tools` | Developer Tools &amp; Code | 17 |
+| `developer-tools` | Developer Tools &amp; Code | 18 |
 | `databases-storage` | Databases &amp; Storage | 19 |
 | `search-knowledge` | Search, RAG &amp; Knowledge | 23 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 6 |
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 ## 📑 Contents
 
 - [Browser & Web Automation](#browser-web-automation) (30)
-- [Developer Tools & Code](#developer-tools-code) (17)
+- [Developer Tools & Code](#developer-tools-code) (18)
 - [Databases & Storage](#databases-storage) (19)
 - [Search, RAG & Knowledge](#search-rag-knowledge) (23)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (6)
@@ -163,6 +163,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [kaiju](https://github.com/KaijuEngine/kaiju) — Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation. — `★4.8k` · `Go` · `#2d-game-engine` `#3d-game-engine` `#ai-agents`
 - [KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. — `★4k` · `Python` · `MIT` · `#ai` `#claude` `#eda`
 - [Google Analytics Mcp](https://github.com/googleanalytics/google-analytics-mcp) — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a... — `★4k` · `Python` · `Apache-2.0` · `#ai-agents` `#analytics` `#claude`
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation`
 
 ### Databases & Storage
 
@@ -314,4 +315,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **149** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **150** · Updated: 2026-12-21_
