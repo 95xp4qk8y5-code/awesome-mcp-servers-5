@@ -1,0 +1,16 @@
+{
+  "name": "Pathmint",
+  "url": "https://pathmint.edge.report",
+  "description": "Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "x402",
+    "payments",
+    "verification"
+  ],
+  "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+  "license": "MIT",
+  "affiliation": true
+}
