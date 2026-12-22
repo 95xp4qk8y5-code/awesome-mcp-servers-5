@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-183-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-184-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`183` active · `168` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`184` active · `169` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (18)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (25)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (37)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (19)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (25)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (37)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
 
 ---
 
@@ -103,6 +103,7 @@
 - [kaiju](https://github.com/KaijuEngine/kaiju) — Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation. — `★4.8k` · `Go` · `#2d-game-engine` `#3d-game-engine` `#ai-agents`
 - [Google Analytics Mcp](https://github.com/googleanalytics/google-analytics-mcp) — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a... — `★4k` · `Python` · `Apache-2.0` · `#ai-agents` `#analytics` `#claude`
 - [KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. — `★4k` · `Python` · `MIT` · `#ai` `#claude` `#eda`
+- [Miak](https://github.com/miak-ai/miak) — GPU compute for AI agents, with a public receipt for every job. Built on Hedera. — `★0` · `Python` · `MIT` · `#mcp` `#gpu` `#compute`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation`
 
 ### Databases & Storage
@@ -332,4 +333,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **183** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **184** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

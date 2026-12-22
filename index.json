@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 183,
+  "entry_count": 184,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3579,6 +3579,28 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-07",
       "stars": 0,
+      "license": "MIT"
+    },
+    {
+      "slug": "miak",
+      "name": "Miak",
+      "url": "https://github.com/miak-ai/miak",
+      "description": "GPU compute for AI agents, with a public receipt for every job. Built on Hedera.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "gpu",
+        "compute",
+        "x402",
+        "hedera"
+      ],
+      "github": "https://github.com/miak-ai/miak",
+      "submitted_by": "armen-karapetyan7",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "Python",
       "license": "MIT"
     },
     {
