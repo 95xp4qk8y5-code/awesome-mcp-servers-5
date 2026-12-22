@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 181,
+  "entry_count": 182,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3512,6 +3512,29 @@
       "pushed_at": "2026-11-12",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "all-ai-data-api",
+      "name": "All AI Data API",
+      "url": "https://allai-api.allaihq.workers.dev",
+      "description": "Hosted remote MCP server and API that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 30 annotated MCP tools, 1,385 tools in the full catalog, free daily trial.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "documents",
+        "invoices"
+      ],
+      "github": "https://github.com/aifusionone/allai-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "aifusionone",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-09",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "awesome-directory-mcp",
