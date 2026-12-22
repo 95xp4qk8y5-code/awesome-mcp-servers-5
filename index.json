@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 182,
+  "entry_count": 183,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3886,6 +3886,23 @@
       ],
       "affiliation": true,
       "submitted_by": "kommaks-i",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "instaseer-mcp",
+      "name": "Instaseer MCP",
+      "url": "https://www.instaseer.com/mcp",
+      "description": "Hosted MCP server for comparing saved public Instagram account reports and reading post evidence with source links. Uses OAuth and requires owner approval for new research.",
+      "category": "remote-mcp",
+      "tags": [
+        "instagram",
+        "analytics",
+        "research",
+        "oauth"
+      ],
+      "submitted_by": "singaporeandurian",
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
