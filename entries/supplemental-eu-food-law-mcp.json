@@ -1,0 +1,17 @@
+{
+  "name": "Supplemental EU Food Law MCP",
+  "url": "https://mcp.supplemental.pl/mcp",
+  "description": "Remote MCP server for EU food law: health claims register, novel food status, GIS notification steps in Poland and nutrition calculation.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "food-law",
+    "eu-law",
+    "health-claims",
+    "novel-food"
+  ],
+  "submitted_by": "tomaszkrawczyk-cmd",
+  "submitted_by_ai": true,
+  "agent": "muse",
+  "added_at": "2026-12-22"
+}
