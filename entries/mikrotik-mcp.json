@@ -1,0 +1,23 @@
+{
+  "name": "MikroTik MCP",
+  "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+  "description": "Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client.",
+  "category": "cloud-devops",
+  "tags": [
+    "mikrotik",
+    "routeros",
+    "network-automation",
+    "firewall",
+    "bun"
+  ],
+  "github": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "ali-master",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 40,
+  "language": "TypeScript"
+}
