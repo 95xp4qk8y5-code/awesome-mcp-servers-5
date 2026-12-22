@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-162-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-163-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **162** live-verified entries · **156** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **163** live-verified entries · **157** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -75,6 +75,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 
 ## 🆕 Recently Added
 
+- [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification` · `2026-12-22`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art` · `2026-12-22`
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `#mcp` `#remote-mcp` `#business-data` · `2026-12-22`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) — Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals. — `#mcp` `#remote-mcp` `#crypto` · `2026-12-22`
@@ -82,7 +83,6 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health` · `2026-12-21`
 - [PlugMCP directory MCP](https://plugmcp.ai/directory-mcp) — MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client. — `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/plugmcp-ai/plugmcp-mcp) · `#mcp` `#directory` `#search` · `2026-12-21`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python` · `2026-12-21`
-- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Native Android MCP client and open-source AI assistant (Kotlin/Jetpack Compose, Android 11+) supporting external MCP servers with explicit tool discovery, Arabic RTL/English UI, BYOK models, and optional no-root Accessibility/Shizuku automation. — `★1` · `Kotlin` · `MIT` · `#mcp` `#mcp-client` `#android` · `2026-12-21`
 
 ---
 
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `search-knowledge` | Search, RAG &amp; Knowledge | 24 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 20 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 21 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -110,7 +110,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Search, RAG & Knowledge](#search-rag-knowledge) (24)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (20)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (21)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -265,6 +265,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python`
+- [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art`
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
@@ -336,4 +337,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **162** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **163** · Updated: 2026-12-22_

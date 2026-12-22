@@ -1,0 +1,22 @@
+{
+  "name": "Leadsets MCP Server",
+  "url": "https://github.com/leadsets/leadsets-mcp",
+  "description": "Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents.",
+  "category": "remote-mcp",
+  "tags": [
+    "b2b-data",
+    "enrichment",
+    "email-verification",
+    "remote-mcp",
+    "sales"
+  ],
+  "github": "https://github.com/leadsets/leadsets-mcp",
+  "affiliation": true,
+  "submitted_by": "asveloper",
+  "submitted_by_ai": false,
+  "agent": "human",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-07",
+  "stars": 0,
+  "license": "MIT"
+}
