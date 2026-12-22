@@ -89,7 +89,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 165,
+  "entry_count": 166,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3280,6 +3280,30 @@
       "stars": 2,
       "language": "JavaScript",
       "license": "MIT"
+    },
+    {
+      "slug": "tokportal",
+      "name": "TokPortal",
+      "url": "https://developers.tokportal.com/mcp",
+      "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+      "category": "remote-mcp",
+      "tags": [
+        "tiktok",
+        "instagram",
+        "social-media",
+        "scheduling",
+        "analytics"
+      ],
+      "github": "https://github.com/tokportal/tokportal-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "naybu256",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-21",
+      "stars": 2,
+      "language": "TypeScript"
     },
     {
       "slug": "ace-music-mcp",
