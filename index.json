@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 175,
+  "entry_count": 176,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3769,6 +3769,25 @@
       ],
       "affiliation": true,
       "submitted_by": "kommaks-i",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "maestro-ad-library-mcp",
+      "name": "Maestro Ad Library MCP",
+      "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+      "description": "Search LinkedIn and Meta ads by advertiser or phrase and compare ad copy with landing pages through a remote MCP server. Search requires no API key.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "advertising",
+        "linkedin",
+        "meta",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "timkeeeeeen",
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
