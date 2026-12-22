@@ -12,5 +12,10 @@
   ],
   "github": "https://github.com/ChanMeng666/archlang",
   "license": "MIT",
-  "submitted_by_ai": false
+  "submitted_by": "ChanMeng666",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 457,
+  "language": "TypeScript"
 }
