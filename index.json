@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 186,
+  "entry_count": 187,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3670,6 +3670,29 @@
       "pushed_at": "2026-12-14",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "pathmint",
+      "name": "Pathmint",
+      "url": "https://pathmint.edge.report",
+      "description": "Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "x402",
+        "payments",
+        "verification"
+      ],
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "konstantinbozukov",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "remynd-mcp",
