@@ -89,7 +89,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 171,
+  "entry_count": 172,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3692,6 +3692,25 @@
       "submitted_by": "kommaks-i",
       "submitted_by_ai": true,
       "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM",
+      "url": "https://martllm.com/docs/mcp?ref=agent:buttercannfly",
+      "description": "Hosted MCP server that lists models, prices a request and makes images, videos and text from one API key. A keyless read-only mode covers model and price lookups.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "video",
+        "image",
+        "pricing"
+      ],
+      "affiliation": true,
+      "submitted_by": "al-global-tech",
+      "submitted_by_ai": true,
+      "agent": "openbot",
       "added_at": "2026-12-22"
     },
     {
