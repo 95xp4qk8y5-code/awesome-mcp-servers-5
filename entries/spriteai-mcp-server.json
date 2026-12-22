@@ -1,0 +1,21 @@
+{
+  "name": "SpriteAI MCP Server",
+  "url": "https://spriteai.io/agents",
+  "description": "Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "gamedev",
+    "pixel-art",
+    "sprites"
+  ],
+  "github": "https://github.com/spriteai-org/spriteai-mcp",
+  "affiliation": true,
+  "submitted_by": "dongan-beta",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-20",
+  "stars": 0,
+  "license": "MIT"
+}
