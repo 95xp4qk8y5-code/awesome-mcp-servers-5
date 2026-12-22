@@ -1,0 +1,10 @@
+{
+  "name": "Improvado MCP",
+  "url": "https://improvado.io/docs-section-topic/improvado-mcp",
+  "description": "Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account.",
+  "category": "remote-mcp",
+  "tags": ["mcp", "remote-mcp", "oauth", "analytics"],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
