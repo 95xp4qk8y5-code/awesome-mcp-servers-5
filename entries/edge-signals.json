@@ -12,5 +12,11 @@
   ],
   "github": "https://github.com/konstantinbozukov/edge-signals-kits",
   "license": "MIT",
-  "affiliation": true
+  "affiliation": true,
+  "submitted_by": "konstantinbozukov",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 0,
+  "language": "TypeScript"
 }

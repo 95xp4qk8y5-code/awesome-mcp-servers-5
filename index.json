@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 185,
+  "entry_count": 186,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3579,6 +3579,29 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "edge-signals",
+      "name": "Edge Signals",
+      "url": "https://signals.edge.report",
+      "description": "Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "x402",
+        "crypto",
+        "finance"
+      ],
+      "github": "https://github.com/konstantinbozukov/edge-signals-kits",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "konstantinbozukov",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "leadsets-mcp-server",
