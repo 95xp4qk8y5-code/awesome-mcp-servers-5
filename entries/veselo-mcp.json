@@ -1,0 +1,18 @@
+{
+  "name": "Veselo MCP",
+  "url": "https://veselo.ai/connect",
+  "description": "Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "multimodal",
+    "oauth2",
+    "ai-api"
+  ],
+  "github": "https://github.com/KOLAYDER69/veselo-ai",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
