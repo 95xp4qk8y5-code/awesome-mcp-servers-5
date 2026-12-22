@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-178-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-179-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`178` active · `166` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`179` active · `167` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -34,16 +34,16 @@
 
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. — `★40` · `TypeScript` · `MIT` · `2026-12-22` · `#mikrotik` `#routeros` `#network-automation`
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `2026-12-22` · `#mcp` `#invoicing` `#ksef`
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Checks an x402 endpoint's 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free. — `★31` · `Python` · `Apache-2.0` · `2026-12-22`
 - [TokPortal](https://developers.tokportal.com/mcp) — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `Remote MCP` · `★2` · `TypeScript` · `MIT` · [GitHub](https://github.com/tokportal/tokportal-mcp) · `2026-12-22` · `#tiktok` `#instagram` `#social-media`
 - [BeReach](https://bereach.ai/linkedin-claude) — Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) · `2026-12-22` · `#mcp` `#remote-mcp` `#oauth`
 - [BulkPublish](https://www.bulkpublish.com/) — Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `2026-12-22` · `#mcp` `#remote-mcp` `#social-media`
-- [60db MCP Server](https://60db.ai/) — Hosted MCP server for the 60db voice platform. Gives agents tools for text to speech, speech to text, voice management and voice agents. Requires a 60db account. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `2026-12-22` · `#mcp` `#text-to-speech` `#speech-to-text`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (18)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (24)](#search-rag-knowledge) · [Productivity & SaaS Integrations (7)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (35)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (8)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (18)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (24)](#search-rag-knowledge) · [Productivity & SaaS Integrations (7)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (35)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
 
 ---
 
@@ -255,6 +255,7 @@
 - [Davinci Resolve Mcp](https://github.com/samuelgursky/davinci-resolve-mcp) — MCP server integration for DaVinci Resolve Studio — `★4.9k` · `Python` · `MIT` · `#blackmagic` `#blackmagic-design` `#blackmagicdesign`
 - [Mcp Server Chart](https://github.com/antvis/mcp-server-chart) — A visualization mcp &amp; skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis. — `★4.4k` · `TypeScript` · `MIT` · `#antv` `#llm` `#mcp`
 - [Godot Ai](https://github.com/hi-godot/godot-ai) — Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun. — `★4.2k` · `GDScript` · `MIT` · `#ai` `#game-development` `#godot`
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Checks an x402 endpoint's 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free. — `★31` · `Python` · `Apache-2.0`
 
 ---
 
@@ -327,4 +328,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **178** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **179** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

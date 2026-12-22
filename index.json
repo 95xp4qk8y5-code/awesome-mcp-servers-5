@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 178,
+  "entry_count": 179,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3290,6 +3290,21 @@
       "pushed_at": "2026-12-22",
       "stars": 39,
       "language": "Elixir"
+    },
+    {
+      "slug": "x402-conformance",
+      "name": "x402 Conformance",
+      "url": "https://github.com/atsp-protocol/x402-conformance",
+      "description": "Checks an x402 endpoint's 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free.",
+      "category": "other",
+      "github": "https://github.com/atsp-protocol/x402-conformance",
+      "submitted_by": "mgillr",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 31,
+      "language": "Python",
+      "license": "Apache-2.0"
     },
     {
       "slug": "ai-k-stock-data",
