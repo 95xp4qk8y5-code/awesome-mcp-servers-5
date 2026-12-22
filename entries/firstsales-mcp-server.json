@@ -1,0 +1,18 @@
+{
+  "name": "FirstSales MCP Server",
+  "url": "https://firstsales.io/developers",
+  "description": "Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "email",
+    "sales",
+    "deliverability",
+    "dns"
+  ],
+  "affiliation": true,
+  "submitted_by": "uditgoenka",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}

@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-166-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-167-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **166** live-verified entries · **159** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **167** live-verified entries · **159** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -80,9 +80,9 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification` · `2026-12-22`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art` · `2026-12-22`
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `#mcp` `#remote-mcp` `#business-data` · `2026-12-22`
+- [FirstSales MCP Server](https://firstsales.io/developers) — Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account. — `#mcp` `#email` `#sales` · `2026-12-22`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account. — `#mcp` `#remote-mcp` `#oauth` · `2026-12-22`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) — Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals. — `#mcp` `#remote-mcp` `#crypto` · `2026-12-22`
-- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
 
 ---
 
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `search-knowledge` | Search, RAG &amp; Knowledge | 24 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 16 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 24 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 25 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -110,7 +110,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Search, RAG & Knowledge](#search-rag-knowledge) (24)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (16)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (24)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (25)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -274,6 +274,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `#advertising` `#ad-research` `#meta-ads`
 - [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) — Search B2B creators, newsletters and podcasts by topic and check which brands they mention through a read-only remote MCP server. No API key is required. — `#mcp` `#creators` `#newsletters`
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `#mcp` `#remote-mcp` `#business-data`
+- [FirstSales MCP Server](https://firstsales.io/developers) — Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account. — `#mcp` `#email` `#sales`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account. — `#mcp` `#remote-mcp` `#oauth`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) — Free, keyless remote MCP server for crypto news: stories ranked by AI market-impact score, search, topics, an AI market digest and Bitcoin signals. — `#mcp` `#remote-mcp` `#crypto`
 - [Peeve](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user. — `#mcp` `#remote` `#customer-support`
@@ -340,4 +341,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **166** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **167** · Updated: 2026-12-22_
