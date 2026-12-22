@@ -3,8 +3,18 @@
   "url": "https://www.bulkpublish.com",
   "description": "Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents.",
   "category": "remote-mcp",
-  "tags": ["mcp", "remote-mcp", "social-media", "scheduling"],
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "social-media",
+    "scheduling"
+  ],
   "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
   "license": "MIT",
-  "affiliation": true
+  "affiliation": true,
+  "submitted_by": "azeemkafridi",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-15",
+  "stars": 1
 }
