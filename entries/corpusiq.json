@@ -1,0 +1,14 @@
+{
+  "name": "CorpusIQ",
+  "url": "https://corpusiq.io/mcp",
+  "description": "Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "business-data",
+    "analytics"
+  ],
+  "submitted_by_ai": true,
+  "agent": "hermes"
+}
