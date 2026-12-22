@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 177,
+  "entry_count": 178,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -3701,6 +3701,28 @@
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-21",
       "stars": 0
+    },
+    {
+      "slug": "zaptoll",
+      "name": "ZapToll",
+      "url": "https://github.com/agrandrey-sys/zaptoll",
+      "description": "Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "x402",
+        "finance",
+        "data"
+      ],
+      "github": "https://github.com/agrandrey-sys/zaptoll",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "agrandrey-sys",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "adspy",
