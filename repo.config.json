@@ -5,6 +5,35 @@
   "title": "Awesome MCP Servers",
   "emoji": "🔌",
   "tagline": "AI-first curated directory of Model Context Protocol (MCP) servers, clients, gateways, and SDKs — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified, dead-link-free directory of MCP servers, remote endpoints & clients — weekly star velocity, copy-paste configs, searchable web UI, RSS & free Remote MCP.",
+  "flagship": true,
+  "starter_picks": [
+    {
+      "slug": "modelcontextprotocol-servers",
+      "why": "Official reference MCP implementations maintained by Anthropic & the MCP org"
+    },
+    {
+      "slug": "context7-mcp",
+      "why": "Injects up-to-date, version-specific docs directly into coding agents"
+    },
+    {
+      "slug": "chrome-devtools-mcp",
+      "why": "Gives coding agents live Chrome DevTools inspection, traces, and console access"
+    },
+    {
+      "slug": "n8n",
+      "why": "Visual workflow automation with native MCP & AI agent nodes"
+    },
+    {
+      "slug": "scrapling",
+      "why": "Adaptive web scraping framework built to bypass fragile CSS selectors"
+    },
+    {
+      "slug": "gemini-cli",
+      "why": "Open-source terminal coding agent with built-in MCP tool connectivity"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of Model Context Protocol (MCP) servers, clients, gateways, and SDKs — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "MCP Servers, Clients, Gateways & SDKs",
   "max_inactive_days": 180,
