@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-179-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-180-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`179` active · `167` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`180` active · `167` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (18)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (24)](#search-rag-knowledge) · [Productivity & SaaS Integrations (7)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (35)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (18)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (24)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (35)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
 
 ---
 
@@ -163,6 +163,7 @@
 - [Mcp Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) — MCP server that interacts with Obsidian via the Obsidian rest API community plugin — `★4.6k` · `Python` · `MIT`
 - [Excel Mcp Server](https://github.com/haris-musa/excel-mcp-server) — Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required. — `★4.4k` · `Python` · `MIT` · `#ai` `#automation` `#charts`
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos`
+- [ALL AI FORMS](https://allaiforms.com/) — Hosted remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links. — `#mcp` `#remote` `#forms`
 
 ### Cloud, DevOps & Infrastructure
 
@@ -328,4 +329,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **179** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **180** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
