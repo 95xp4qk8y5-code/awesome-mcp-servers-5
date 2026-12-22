@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-173-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-174-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/mcp-servers/](https://buttercannfly.github.io/awesome/mcp-servers/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **173** live-verified entries · **163** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **174** live-verified entries · **164** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -76,13 +76,13 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 ## 🆕 Recently Added
 
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. — `★40` · `TypeScript` · `MIT` · `#mikrotik` `#routeros` `#network-automation` · `2026-12-22`
+- [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `#mcp` `#invoicing` `#ksef` · `2026-12-22`
 - [TokPortal](https://developers.tokportal.com/mcp) — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `★2` · `TypeScript` · `MIT` · [GitHub](https://github.com/tokportal/tokportal-mcp) · `#tiktok` `#instagram` `#social-media` · `2026-12-22`
 - [BeReach](https://bereach.ai/linkedin-claude) — Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. — `★1` · `MIT` · [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) · `#mcp` `#remote-mcp` `#oauth` · `2026-12-22`
 - [BulkPublish](https://www.bulkpublish.com/) — Hosted MCP server for scheduling and publishing social media posts to 15 networks, with media upload, analytics, inbox and comment tools for AI agents. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `#mcp` `#remote-mcp` `#social-media` · `2026-12-22`
 - [60db MCP Server](https://60db.ai/) — Hosted MCP server for the 60db voice platform. Gives agents tools for text to speech, speech to text, voice management and voice agents. Requires a 60db account. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#mcp` `#text-to-speech` `#speech-to-text` · `2026-12-22`
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification` · `2026-12-22`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art` · `2026-12-22`
-- [Veselo MCP](https://veselo.ai/connect) — Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#mcp` `#remote-mcp` `#multimodal` · `2026-12-22`
 
 ---
 
@@ -96,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 | `search-knowledge` | Search, RAG &amp; Knowledge | 24 |
 | `productivity-apps` | Productivity &amp; SaaS Integrations | 7 |
 | `cloud-devops` | Cloud, DevOps &amp; Infrastructure | 17 |
-| `remote-mcp` | Remote &amp; Hosted MCP Servers | 30 |
+| `remote-mcp` | Remote &amp; Hosted MCP Servers | 31 |
 | `clients-sdks` | MCP Clients, Gateways &amp; SDKs | 20 |
 | `other` | Other MCP Servers &amp; Tools | 8 |
 
@@ -110,7 +110,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Search, RAG & Knowledge](#search-rag-knowledge) (24)
 - [Productivity & SaaS Integrations](#productivity-saas-integrations) (7)
 - [Cloud, DevOps & Infrastructure](#cloud-devops-infrastructure) (17)
-- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (30)
+- [Remote & Hosted MCP Servers](#remote-hosted-mcp-servers) (31)
 - [MCP Clients, Gateways & SDKs](#mcp-clients-gateways-sdks) (20)
 - [Other MCP Servers & Tools](#other-mcp-servers-tools) (8)
 
@@ -263,6 +263,7 @@ gh issue create --repo buttercannfly/awesome-mcp-servers \
 - [Peekaboo](https://github.com/openclaw/Peekaboo) — Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models. — `★5.6k` · `Swift` · `MIT` · `#ai` `#macos` `#mcp`
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
+- [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `#mcp` `#invoicing` `#ksef`
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [TokPortal](https://developers.tokportal.com/mcp) — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `★2` · `TypeScript` · `MIT` · [GitHub](https://github.com/tokportal/tokportal-mcp) · `#tiktok` `#instagram` `#social-media`
@@ -347,4 +348,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **173** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **174** · Updated: 2026-12-22_

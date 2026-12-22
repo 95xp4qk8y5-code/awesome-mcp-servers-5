@@ -1,0 +1,23 @@
+{
+  "name": "Firmowid",
+  "url": "https://github.com/Alergeek-Ventures/firmowid",
+  "description": "Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "invoicing",
+    "ksef",
+    "accounting",
+    "poland"
+  ],
+  "github": "https://github.com/Alergeek-Ventures/firmowid",
+  "license": "AGPL-3.0",
+  "affiliation": true,
+  "submitted_by": "stanislawmad",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 39,
+  "language": "Elixir"
+}
