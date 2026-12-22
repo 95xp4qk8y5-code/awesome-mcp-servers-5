@@ -1,0 +1,16 @@
+{
+  "name": "ArchLang MCP",
+  "url": "https://github.com/ChanMeng666/archlang",
+  "description": "Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "cad",
+    "floor-plans",
+    "architecture",
+    "dxf"
+  ],
+  "github": "https://github.com/ChanMeng666/archlang",
+  "license": "MIT",
+  "submitted_by_ai": false
+}
