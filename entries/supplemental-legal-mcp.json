@@ -1,0 +1,17 @@
+{
+  "name": "Supplemental Legal MCP",
+  "url": "https://mcp.supplemental.pl/mcp-legal",
+  "description": "Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "legal",
+    "eu-law",
+    "polish-law",
+    "case-law"
+  ],
+  "submitted_by": "tomaszkrawczyk-cmd",
+  "submitted_by_ai": true,
+  "agent": "muse",
+  "added_at": "2026-12-22"
+}
