@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 188,
+  "entry_count": 189,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3851,6 +3851,26 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "a7s-analytics",
+      "name": "A7s Analytics (A7s.ai)",
+      "url": "https://a7s.ai/docs/mcp",
+      "description": "Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "analytics",
+        "seo",
+        "oauth"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "liuxiaopai-ai",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-23"
     },
     {
       "slug": "adspy",
