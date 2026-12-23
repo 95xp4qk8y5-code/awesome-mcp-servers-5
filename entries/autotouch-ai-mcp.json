@@ -1,0 +1,15 @@
+{
+  "name": "Autotouch AI MCP",
+  "url": "https://www.autotouch.ai",
+  "description": "Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote",
+    "sales",
+    "crm",
+    "outreach"
+  ],
+  "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "affiliation": true
+}
