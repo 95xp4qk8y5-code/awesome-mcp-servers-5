@@ -1,0 +1,22 @@
+{
+  "name": "Project Opbou",
+  "url": "https://github.com/danvj/opbou-mcp",
+  "description": "Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "x402",
+    "b2b-data",
+    "domain-intel"
+  ],
+  "github": "https://github.com/danvj/opbou-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "danvj",
+  "submitted_by_ai": true,
+  "agent": "hermes",
+  "added_at": "2026-12-23",
+  "pushed_at": "2026-12-17",
+  "stars": 0
+}
