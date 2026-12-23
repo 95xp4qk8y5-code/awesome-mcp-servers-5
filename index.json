@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 193,
+  "entry_count": 194,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3532,6 +3532,29 @@
       "pushed_at": "2026-12-22",
       "stars": 1,
       "language": "TypeScript"
+    },
+    {
+      "slug": "viewlify",
+      "name": "Viewlify",
+      "url": "https://viewlify.app/tiktok-data-api",
+      "description": "Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator's usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "tiktok",
+        "social-media",
+        "analytics"
+      ],
+      "github": "https://github.com/benjaminb10/viewlify-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "benjaminb10",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-06",
+      "stars": 1
     },
     {
       "slug": "60db-mcp-server",
