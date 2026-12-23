@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 195,
+  "entry_count": 196,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3646,6 +3646,29 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "claytoncyber-mcp",
+      "name": "Clayton Cybersecurity MCP",
+      "url": "https://claytoncyber.com/mcp",
+      "description": "Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "security",
+        "devsecops",
+        "osint"
+      ],
+      "github": "https://github.com/claytoncybersecurity/claytoncyber-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Mathias-SaaS",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-23",
+      "stars": 0
     },
     {
       "slug": "edge-signals",
