@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-189-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-190-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`189` active · `172` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`190` active · `173` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Musepedia](https://github.com/maebahesioru/musepedia) — MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. — `★0` · `TypeScript` · `MIT` · `2026-12-23` · `#mcp` `#typescript` `#wiki`
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `2026-12-23` · `#mcp` `#remote-mcp` `#analytics`
 - [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) — Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. — `Remote MCP` · `Proprietary` · `2026-12-23` · `#mcp` `#remote-mcp` `#reddit`
 - [ArchLang MCP](https://github.com/ChanMeng666/archlang) — Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks. — `★457` · `TypeScript` · `MIT` · `2026-12-22` · `#mcp` `#cad` `#floor-plans`
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) — Test RouterOS firewall rules against an offline export, compare configuration snapshots and manage MikroTik routers over SSH from an MCP client. — `★40` · `TypeScript` · `MIT` · `2026-12-22` · `#mikrotik` `#routeros` `#network-automation`
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `2026-12-22` · `#mcp` `#invoicing` `#ksef`
-- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Checks an x402 endpoint's 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free. — `★31` · `Python` · `Apache-2.0` · `2026-12-22`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (20)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (25)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (41)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (20)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (26)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (41)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (9)](#other-mcp-servers-tools)
 
 ---
 
@@ -155,6 +155,7 @@
 - [mosint](https://github.com/alpkeskin/mosint) — Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego. — `★6.1k` · `Go` · `MIT` · `#ai-agents` `#cybersecurity` `#data-breach`
 - [PlugMCP directory MCP](https://plugmcp.ai/directory-mcp) — MCP server that lets an agent search the PlugMCP directory for MCP servers and agent skills, compare them, and get the install config for its client. — `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/plugmcp-ai/plugmcp-mcp) · `#mcp` `#directory` `#search`
 - [awesome-directory-mcp](https://github.com/buttercannfly/awesome-directory-mcp) — MCP server to search 1,120+ live-verified open-source projects across 11 CI-curated awesome directories and pre-flight check submission eligibility. — `★0` · `JavaScript` · `MIT` · `#mcp` `#directory` `#search`
+- [Musepedia](https://github.com/maebahesioru/musepedia) — MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. — `★0` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#wiki`
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and pay-per-call API for source-attributed company and product lookups, supplier verification and public-data checks. 366 live services, 31 core MCP tools, 3 free trial calls a day. — `#mcp` `#remote` `#search`
 
 ### Productivity & SaaS Integrations
@@ -338,4 +339,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **189** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **190** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_

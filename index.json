@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 189,
+  "entry_count": 190,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3647,6 +3647,29 @@
       "stars": 0,
       "language": "Python",
       "license": "MIT"
+    },
+    {
+      "slug": "musepedia",
+      "name": "Musepedia",
+      "url": "https://github.com/maebahesioru/musepedia",
+      "description": "MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors.",
+      "category": "search-knowledge",
+      "tags": [
+        "mcp",
+        "typescript",
+        "wiki",
+        "knowledge",
+        "ai-agents"
+      ],
+      "github": "https://github.com/maebahesioru/musepedia",
+      "license": "MIT",
+      "submitted_by": "maebahesioru",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-20",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "neomundi-measurement-mcp",
