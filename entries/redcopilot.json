@@ -1,0 +1,18 @@
+{
+  "name": "RedCopilot",
+  "url": "https://redcopilot.certifiedkarma.com/reddit-mcp/",
+  "description": "Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "reddit",
+    "market-research",
+    "read-only"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by": "certifiedkarma",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
