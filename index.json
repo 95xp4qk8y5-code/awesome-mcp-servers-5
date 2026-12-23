@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 191,
+  "entry_count": 192,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3828,6 +3828,28 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-20",
       "stars": 0,
+      "license": "MIT"
+    },
+    {
+      "slug": "swaproute-mcp",
+      "name": "SwapRoute MCP",
+      "url": "https://botshelfvampire.github.io/swaproute-mcp/",
+      "description": "Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet.",
+      "category": "other",
+      "tags": [
+        "crypto",
+        "defi",
+        "swap",
+        "web3",
+        "finance"
+      ],
+      "github": "https://github.com/BotShelfVampire/swaproute-mcp",
+      "submitted_by": "BotShelfVampire",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-23",
+      "stars": 0,
+      "language": "JavaScript",
       "license": "MIT"
     },
     {
