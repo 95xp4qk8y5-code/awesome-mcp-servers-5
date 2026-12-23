@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-194-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-195-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`194` active · `177` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`195` active · `178` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -36,14 +36,14 @@
 - [Viewlify](https://viewlify.app/tiktok-data-api) — Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator's usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/benjaminb10/viewlify-mcp) · `2026-12-23` · `#mcp` `#remote-mcp` `#tiktok`
 - [Autotouch AI MCP](https://www.autotouch.ai/) — Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `2026-12-23` · `#mcp` `#remote` `#sales`
 - [Musepedia](https://github.com/maebahesioru/musepedia) — MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. — `★0` · `TypeScript` · `MIT` · `2026-12-23` · `#mcp` `#typescript` `#wiki`
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) — Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/badjilounes/sofia-mcp) · `2026-12-23` · `#social-media` `#marketing` `#scheduling`
 - [SwapRoute MCP](https://botshelfvampire.github.io/swaproute-mcp/) — Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/BotShelfVampire/swaproute-mcp) · `2026-12-23` · `#crypto` `#defi` `#swap`
-- [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `2026-12-23` · `#mcp` `#remote-mcp` `#analytics`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (20)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (26)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (44)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (20)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (26)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (45)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -216,6 +216,7 @@
 - [Pathmint](https://pathmint.edge.report/) — Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) · `#mcp` `#remote-mcp` `#x402`
 - [SealedIn MCP](https://sealedin.ai/mcp) — Read-only model, pricing and API documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. — `Remote MCP` · `★0` · `HTML` · `MIT` · [GitHub](https://github.com/sealedin/sealedin.github.io) · `#privacy` `#no-registration` `#uncensored`
 - [SlipHaul](https://github.com/agrandrey-sys/sliphaul-examples) — Examples for calling SlipHaul, a remote MCP server with 14 pay-per-call freight paperwork tools for trucking, paid with x402 USDC on Base or a prepaid API key. — `★0` · `Python` · `MIT` · `#mcp` `#x402` `#trucking`
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) — Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/badjilounes/sofia-mcp) · `#social-media` `#marketing` `#scheduling`
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art`
 - [Veselo MCP](https://veselo.ai/connect) — Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#mcp` `#remote-mcp` `#multimodal`
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
@@ -343,4 +344,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **194** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **195** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_

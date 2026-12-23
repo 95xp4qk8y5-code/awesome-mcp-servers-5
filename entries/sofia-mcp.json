@@ -1,0 +1,19 @@
+{
+  "name": "Sofia MCP",
+  "url": "https://docs.sofia-post.com/en/developers/mcp",
+  "description": "Hosted MCP server for drafting and scheduling social media posts, finding media and reviewing post performance with a Sofia account and OAuth.",
+  "category": "remote-mcp",
+  "tags": [
+    "social-media",
+    "marketing",
+    "scheduling"
+  ],
+  "github": "https://github.com/badjilounes/sofia-mcp",
+  "submitted_by": "badjilounes",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-23",
+  "pushed_at": "2026-12-22",
+  "stars": 0,
+  "license": "MIT"
+}
