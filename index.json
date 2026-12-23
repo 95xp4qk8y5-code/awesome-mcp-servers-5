@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 192,
+  "entry_count": 193,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -3579,6 +3579,28 @@
       "pushed_at": "2026-12-09",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "slug": "autotouch-ai-mcp",
+      "name": "Autotouch AI MCP",
+      "url": "https://www.autotouch.ai",
+      "description": "Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "sales",
+        "crm",
+        "outreach"
+      ],
+      "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "affiliation": true,
+      "submitted_by": "nicolonic",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-16",
+      "stars": 0,
+      "license": "MIT"
     },
     {
       "slug": "awesome-directory-mcp",
