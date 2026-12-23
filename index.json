@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 187,
-  "updated_at": "2026-12-22",
+  "entry_count": 188,
+  "updated_at": "2026-12-23",
   "entries": [
     {
       "slug": "n8n",
@@ -4068,6 +4068,26 @@
       "submitted_by": "asveloper",
       "submitted_by_ai": false,
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "redcopilot",
+      "name": "RedCopilot",
+      "url": "https://redcopilot.certifiedkarma.com/reddit-mcp/",
+      "description": "Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "reddit",
+        "market-research",
+        "read-only"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "certifiedkarma",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-23"
     },
     {
       "slug": "supplemental-eu-food-law-mcp",
