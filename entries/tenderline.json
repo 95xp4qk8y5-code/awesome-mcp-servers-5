@@ -1,7 +1,7 @@
 {
   "name": "Tenderline.uk",
   "url": "https://tenderline.uk/ai-assistant",
-  "description": "Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV codes, and review lot-level competition.",
+  "description": "Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV...",
   "category": "remote-mcp",
   "tags": [
     "mcp",
@@ -12,6 +12,8 @@
   ],
   "license": "Proprietary",
   "affiliation": true,
+  "submitted_by": "turmyshevd",
   "submitted_by_ai": true,
-  "agent": "antigravity"
+  "agent": "antigravity",
+  "added_at": "2026-12-24"
 }

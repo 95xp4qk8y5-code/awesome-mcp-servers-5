@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 205,
+  "entry_count": 206,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4496,6 +4496,26 @@
       "submitted_by_ai": true,
       "agent": "muse",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "tenderline",
+      "name": "Tenderline.uk",
+      "url": "https://tenderline.uk/ai-assistant",
+      "description": "Hosted, read-only Streamable HTTP MCP server (https://mcp.tenderline.uk/mcp, OAuth 2.1) for UK public procurement intelligence: search live Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV...",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "uk-procurement",
+        "tenders",
+        "public-records"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "turmyshevd",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "zerolog-payment-monitor",
