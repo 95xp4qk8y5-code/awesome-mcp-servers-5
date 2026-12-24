@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 210,
+  "entry_count": 211,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3733,6 +3733,28 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-23",
+      "pushed_at": "2026-12-23",
+      "stars": 0
+    },
+    {
+      "slug": "corehu-gpu-cloud",
+      "name": "CoreHu GPU Cloud",
+      "url": "https://corehu.com/developers/mcp",
+      "description": "Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines.",
+      "category": "remote-mcp",
+      "tags": [
+        "gpu",
+        "cloud",
+        "remote",
+        "oauth"
+      ],
+      "github": "https://github.com/halituzun/corehu-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "halituzun",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-24",
       "pushed_at": "2026-12-23",
       "stars": 0
     },
