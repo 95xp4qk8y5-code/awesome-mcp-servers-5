@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 201,
+  "entry_count": 202,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3852,6 +3852,29 @@
       "pushed_at": "2026-12-14",
       "stars": 0,
       "language": "JavaScript"
+    },
+    {
+      "slug": "openingsfirst",
+      "name": "OpeningsFirst",
+      "url": "https://github.com/arpitpatel25/openingsfirst-mcp",
+      "description": "Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid.",
+      "category": "remote-mcp",
+      "tags": [
+        "jobs",
+        "job-search",
+        "career",
+        "h1b",
+        "remote-mcp"
+      ],
+      "github": "https://github.com/arpitpatel25/openingsfirst-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "arpitpatel25",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-24",
+      "pushed_at": "2026-12-23",
+      "stars": 0
     },
     {
       "slug": "pathmint",
