@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 206,
+  "entry_count": 207,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4277,6 +4277,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "corpusiq-corpusiq",
+      "name": "CorpusIQ",
+      "url": "https://www.corpusiq.io/",
+      "description": "Hosted remote MCP server that reads live data from 40+ connected business systems such as QuickBooks, Shopify, HubSpot and Google Analytics and returns source-cited answers.",
+      "category": "databases-storage",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "business-data",
+        "analytics"
+      ],
+      "submitted_by": "Ben-Home",
+      "submitted_by_ai": true,
+      "agent": "hermes",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "corpusiq",

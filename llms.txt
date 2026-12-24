@@ -25,7 +25,7 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/submit.schema.json
-- Complete JSON Index (206 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
+- Complete JSON Index (207 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 - https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 
-## Top Active Entries (60 / 206)
+## Top Active Entries (60 / 207)
 - [Project Opbou](https://github.com/danvj/opbou-mcp) [★0] (remote-mcp): Remote Streamable HTTP MCP server (https://api.oplet.nz/mcp) with 8 deterministic B2B, DNS/domain intelligence, GEO/AI-search audit, and Markdown extraction tools. Pay per call via x402 USDC on Base; free previews available.
 - [n8n](https://github.com/n8n-io/n8n) [★215k] (remote-mcp): Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) [★110k] (browser-web): ️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks:...
@@ -96,4 +96,4 @@ browser-web, developer-tools, databases-storage, search-knowledge, productivity-
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) [★12.4k] (other): MCP Server for Ghidra
 - [Nginx Ui](https://github.com/0xJacky/nginx-ui) [★12k] (cloud-devops): Yet another WebUI for Nginx
 
-_(Showing top 60 of 206 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json for the complete catalog.)_
+_(Showing top 60 of 207 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json for the complete catalog.)_
