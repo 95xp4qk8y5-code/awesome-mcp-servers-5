@@ -1,0 +1,10 @@
+{
+  "name": "TxGuard",
+  "url": "https://github.com/idioma/txguard",
+  "description": "Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing.",
+  "category": "remote-mcp",
+  "tags": ["mcp", "remote-mcp", "security", "web3", "x402"],
+  "github": "https://github.com/idioma/txguard",
+  "license": "MIT",
+  "affiliation": true
+}
