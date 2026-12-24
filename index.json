@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 207,
+  "entry_count": 208,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4116,6 +4116,29 @@
       "stars": 0,
       "language": "JavaScript",
       "license": "MIT"
+    },
+    {
+      "slug": "txguard",
+      "name": "TxGuard",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "security",
+        "web3",
+        "x402"
+      ],
+      "github": "https://github.com/idioma/txguard",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "idioma",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-24",
+      "pushed_at": "2026-12-24",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "veselo-mcp",
