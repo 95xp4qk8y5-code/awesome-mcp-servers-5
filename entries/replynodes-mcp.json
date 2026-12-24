@@ -1,0 +1,23 @@
+{
+  "name": "ReplyNodes MCP",
+  "url": "https://mcp.replynodes.com/mcp",
+  "description": "Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "web-search",
+    "web-scraping",
+    "brand-intelligence"
+  ],
+  "github": "https://github.com/replynodes/replynodes-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "replynodes-ai",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-24",
+  "pushed_at": "2026-12-23",
+  "stars": 4,
+  "language": "JavaScript"
+}
