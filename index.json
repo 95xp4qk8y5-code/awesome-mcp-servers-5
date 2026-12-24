@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 208,
+  "entry_count": 209,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4555,6 +4555,24 @@
       "submitted_by": "turmyshevd",
       "submitted_by_ai": true,
       "agent": "antigravity",
+      "added_at": "2026-12-24"
+    },
+    {
+      "slug": "whichprogram",
+      "name": "whichprogram",
+      "url": "https://www.whichprogram.com/mcp/help",
+      "description": "A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows.",
+      "category": "remote-mcp",
+      "tags": [
+        "affiliate-marketing",
+        "research",
+        "ecommerce",
+        "search"
+      ],
+      "affiliation": true,
+      "submitted_by": "blogmojo",
+      "submitted_by_ai": true,
+      "agent": "codex",
       "added_at": "2026-12-24"
     },
     {

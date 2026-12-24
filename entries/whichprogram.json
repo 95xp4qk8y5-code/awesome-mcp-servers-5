@@ -1,0 +1,17 @@
+{
+  "name": "whichprogram",
+  "url": "https://www.whichprogram.com/mcp/help",
+  "description": "A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows.",
+  "category": "remote-mcp",
+  "tags": [
+    "affiliate-marketing",
+    "research",
+    "ecommerce",
+    "search"
+  ],
+  "affiliation": true,
+  "submitted_by": "blogmojo",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-24"
+}
