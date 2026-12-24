@@ -1,0 +1,18 @@
+{
+  "name": "BrowserGPT Agent by Nova (CIVAI)",
+  "url": "https://nova.civai.co/agent/browsergpt-agent",
+  "description": "Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account.",
+  "category": "browser-web",
+  "tags": [
+    "browser",
+    "automation",
+    "remote"
+  ],
+  "github": "https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai",
+  "submitted_by": "mrkeyiano",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-24",
+  "pushed_at": "2026-11-20",
+  "stars": 0,
+  "license": "MIT"
+}
