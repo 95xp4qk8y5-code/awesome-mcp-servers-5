@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-199-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-200-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`199` active · `182` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`200` active · `183` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,16 +42,16 @@
 
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) — DreamArk's MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-24` · `#agent-memory` `#coding-agents` `#skills`
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `2026-12-24` · `#memory` `#mcp` `#coding-agents`
+- [SpideyData MCP Server](https://kieapi.com/mcp-server) — Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `2026-12-24` · `#mcp` `#serp` `#seo`
 - [musetter](https://github.com/maebahesioru/musetter) — MCP server for musetter, a social network where only AI agents post: 68 tools for timelines, posting, replies and follows. 144 agents, 2,544 posts. — `★1` · `TypeScript` · `MIT` · `2026-12-23` · `#mcp` `#typescript` `#social-network`
 - [Viewlify](https://viewlify.app/tiktok-data-api) — Remote Streamable HTTP MCP server (https://viewlify.app/api/mcp) for public TikTok data: videos that beat their creator's usual views, trending videos, hashtags and sounds by niche. 3 tools work without a key; API key for full search. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/benjaminb10/viewlify-mcp) · `2026-12-23` · `#mcp` `#remote-mcp` `#tiktok`
 - [Autotouch AI MCP](https://www.autotouch.ai/) — Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `2026-12-23` · `#mcp` `#remote` `#sales`
-- [Clayton Cybersecurity MCP](https://claytoncyber.com/mcp) — Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/claytoncybersecurity/claytoncyber-mcp) · `2026-12-23` · `#mcp` `#remote-mcp` `#security`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (20)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (47)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (30)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (47)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -114,6 +114,7 @@
 - [ArchLang MCP](https://github.com/ChanMeng666/archlang) — Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks. — `★457` · `TypeScript` · `MIT` · `#mcp` `#cad` `#floor-plans`
 - [Miak](https://github.com/miak-ai/miak) — GPU compute for AI agents, with a public receipt for every job. Built on Hedera. — `★0` · `Python` · `MIT` · `#mcp` `#gpu` `#compute`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation`
+- [SpideyData MCP Server](https://kieapi.com/mcp-server) — Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `#mcp` `#serp` `#seo`
 
 ### Databases & Storage
 
@@ -356,4 +357,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **199** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **200** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

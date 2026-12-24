@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 199,
+  "entry_count": 200,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3965,6 +3965,28 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "spideydata-mcp-server",
+      "name": "SpideyData MCP Server",
+      "url": "https://kieapi.com/mcp-server",
+      "description": "Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "serp",
+        "seo",
+        "web-scraping",
+        "remote-mcp"
+      ],
+      "github": "https://github.com/spideydata/spideydata-mcp",
+      "license": "MIT",
+      "submitted_by": "spideydata",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-24",
+      "pushed_at": "2026-12-18",
+      "stars": 0
     },
     {
       "slug": "spriteai-mcp-server",
