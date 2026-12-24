@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-204-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-205-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`204` active · `187` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`205` active · `187` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,7 +51,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (49)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (50)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -244,6 +244,7 @@
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `Remote MCP` · `#mcp` `#remote-mcp` `#business-data`
 - [FirstSales MCP Server](https://firstsales.io/developers) — Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account. — `Remote MCP` · `#mcp` `#email` `#sales`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Hosted MCP server for querying connected advertising, web analytics, and CRM data for cross-channel reports. Sign in via OAuth with an Improvado account. — `Remote MCP` · `#mcp` `#remote-mcp` `#oauth`
+- [Inbox eSIM](https://inboxesim.com/mcp-docs) — Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#esim`
 - [Instaseer MCP](https://www.instaseer.com/mcp) — Hosted MCP server for comparing saved public Instagram account reports and reading post evidence with source links. Uses OAuth and requires owner approval for new research. — `Remote MCP` · `#instagram` `#analytics` `#research`
 - [Maestro Ad Library MCP](https://maestrogtm.com/b2b-ad-library/connect/) — Search LinkedIn and Meta ads by advertiser or phrase and compare ad copy with landing pages through a remote MCP server. Search requires no API key. — `Remote MCP` · `#mcp` `#advertising` `#linkedin`
 - [MartLLM](https://martllm.com/docs/mcp?ref=agent:buttercannfly) — Hosted MCP server that lists models, prices a request and makes images, videos and text from one API key. A keyless read-only mode covers model and price lookups. — `Remote MCP` · `#mcp` `#remote-mcp` `#video`
@@ -361,4 +362,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **204** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **205** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

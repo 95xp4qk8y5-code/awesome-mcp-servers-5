@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 204,
+  "entry_count": 205,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4331,6 +4331,26 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "inbox-esim",
+      "name": "Inbox eSIM",
+      "url": "https://inboxesim.com/mcp-docs",
+      "description": "Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "esim",
+        "travel",
+        "price-comparison"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "grnbtqdbyx-create",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "instaseer-mcp",
