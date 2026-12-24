@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-203-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-204-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`203` active · `186` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`204` active · `187` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -45,13 +45,13 @@
 - [BrowserGPT Agent by Nova (CIVAI)](https://nova.civai.co/agent/browsergpt-agent) — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai) · `2026-12-24` · `#browser` `#automation` `#remote`
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `2026-12-24` · `#memory` `#mcp` `#coding-agents`
 - [OpeningsFirst](https://github.com/arpitpatel25/openingsfirst-mcp) — Hosted job search MCP server over 150,000+ company career pages in the US and India: search jobs, check H-1B filings, tailor a résumé, track applications. OAuth; one free run, then paid. — `★0` · `MIT` · `2026-12-24` · `#jobs` `#job-search` `#career`
-- [SpideyData MCP Server](https://kieapi.com/mcp-server) — Remote MCP server for Google/Bing SERP, web scraping, SEO intelligence, and Reddit/YouTube/Amazon/TikTok/X data extraction via Streamable HTTP. — `★0` · `MIT` · [GitHub](https://github.com/spideydata/spideydata-mcp) · `2026-12-24` · `#mcp` `#serp` `#seo`
+- [PDF Agent by Nova (CIVAI)](https://nova.civai.co/agent/pdf-agent) — Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai) · `2026-12-24` · `#pdf` `#markdown` `#documents`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (8)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (49)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (19)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (49)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -178,6 +178,7 @@
 - [Notion Mcp Server](https://github.com/makenotion/notion-mcp-server) — Official Notion MCP Server — `★4.8k` · `TypeScript` · `MIT`
 - [Mcp Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) — MCP server that interacts with Obsidian via the Obsidian rest API community plugin — `★4.6k` · `Python` · `MIT`
 - [Excel Mcp Server](https://github.com/haris-musa/excel-mcp-server) — Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required. — `★4.4k` · `Python` · `MIT` · `#ai` `#automation` `#charts`
+- [PDF Agent by Nova (CIVAI)](https://nova.civai.co/agent/pdf-agent) — Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai) · `#pdf` `#markdown` `#documents`
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. — `★0` · `JavaScript` · `MIT` · `#mcp` `#memory` `#macos`
 - [ALL AI FORMS](https://allaiforms.com/) — Hosted remote MCP server and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links. — `#mcp` `#remote` `#forms`
 
@@ -360,4 +361,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **203** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **204** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_

@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 203,
+  "entry_count": 204,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -3917,6 +3917,25 @@
       "pushed_at": "2026-12-22",
       "stars": 0,
       "language": "TypeScript"
+    },
+    {
+      "slug": "pdf-agent-by-nova-civai",
+      "name": "PDF Agent by Nova (CIVAI)",
+      "url": "https://nova.civai.co/agent/pdf-agent",
+      "description": "Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. Tool calls need a Nova account.",
+      "category": "productivity-apps",
+      "tags": [
+        "pdf",
+        "markdown",
+        "documents"
+      ],
+      "github": "https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai",
+      "submitted_by": "mrkeyiano",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-24",
+      "pushed_at": "2026-11-20",
+      "stars": 0,
+      "license": "MIT"
     },
     {
       "slug": "project-opbou",
