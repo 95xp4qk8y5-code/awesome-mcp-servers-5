@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 209,
+  "entry_count": 210,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -4300,6 +4300,25 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-21"
+    },
+    {
+      "slug": "bitpont-mcp",
+      "name": "Bitpont MCP",
+      "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions.",
+      "category": "remote-mcp",
+      "tags": [
+        "defi",
+        "lending",
+        "ethereum",
+        "solana",
+        "market-data"
+      ],
+      "affiliation": true,
+      "submitted_by": "bitpont",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "corpusiq-corpusiq",
