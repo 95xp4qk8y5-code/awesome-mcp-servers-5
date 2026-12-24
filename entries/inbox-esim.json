@@ -1,0 +1,17 @@
+{
+  "name": "Inbox eSIM",
+  "url": "https://inboxesim.com/mcp-docs",
+  "description": "Hosted Streamable HTTP MCP server (https://inboxesim.com/mcp, no sign-in) to find travel eSIM data plans, compare dated eSIM prices across brands, check whether a phone takes an eSIM and look up an order.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "esim",
+    "travel",
+    "price-comparison"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
