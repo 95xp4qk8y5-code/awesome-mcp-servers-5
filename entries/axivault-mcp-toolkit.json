@@ -1,0 +1,18 @@
+{
+  "name": "AxiVault Web3 & MCP Security Toolkit",
+  "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "description": "Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "security",
+    "evm",
+    "supply-chain",
+    "x402"
+  ],
+  "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
