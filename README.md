@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-212-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-213-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`212` active · `190` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`213` active · `191` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `2026-12-25` · `#mcp` `#sports` `#football`
 - [Magent](https://github.com/Marciola/magent-mcp) — Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. — `★0` · `MIT` · `2026-12-25` · `#mcp` `#remote-mcp` `#health`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `2026-12-24` · `#mcp` `#remote-mcp` `#web-search`
 - [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) — DreamArk's MCP server lets coding agents find and reuse reviewed skills from a hosted registry. For example, the public web-ui-ux-qa skill can guide a keyboard focus check before and after adding a form field. Searches send a task description to the registry. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-24` · `#agent-memory` `#coding-agents` `#skills`
 - [BrowserGPT Agent by Nova (CIVAI)](https://nova.civai.co/agent/browsergpt-agent) — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. Tool calls need a Nova account. — `★0` · `MIT` · [GitHub](https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai) · `2026-12-24` · `#browser` `#automation` `#remote`
 - [CoreHu GPU Cloud](https://corehu.com/developers/mcp) — Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/halituzun/corehu-mcp) · `2026-12-24` · `#gpu` `#cloud` `#remote`
-- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Stdio MCP server that gives AI Agents such as Claude Code, Codex and Cursor a shared cloud memory, so context saved in one Agent can be recalled in another. — `★0` · `TypeScript` · `Apache-2.0` · `2026-12-24` · `#memory` `#mcp` `#coding-agents`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (56)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
+[Browser & Web Automation (31)](#browser-web-automation) · [Developer Tools & Code (21)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (28)](#search-rag-knowledge) · [Productivity & SaaS Integrations (9)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (17)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (57)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (20)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (10)](#other-mcp-servers-tools)
 
 ---
 
@@ -215,6 +215,7 @@
 - [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) — MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted... — `★5.4k` · `Python` · `MIT` · `#claude-desktop` `#cryptocurrency` `#market-data`
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that work faster with fewer tokens. — `★5.1k` · `Rust` · `Apache-2.0` · `#agent-security` `#ai-agents` `#code-mode`
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) — Hosted MCP server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. — `★39` · `Elixir` · `AGPL-3.0` · `#mcp` `#invoicing` `#ksef`
+- [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) — Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp. — `★16` · `JavaScript` · `MIT` · `#mcp` `#sports` `#football`
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free keyless remote MCP server for Korean equities: KOSPI/KOSDAQ/KONEX closes, DART filings, earnings and filing-impact stats. — `★6` · `JavaScript` · `MIT` · `#mcp` `#finance` `#korean-stocks`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `#mcp` `#remote-mcp` `#web-search`
@@ -369,4 +370,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **212** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **213** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

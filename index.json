@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 212,
+  "entry_count": 213,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -3327,6 +3327,30 @@
       "stars": 31,
       "language": "Python",
       "license": "Apache-2.0"
+    },
+    {
+      "slug": "sportscore-mcp",
+      "name": "SportScore MCP",
+      "url": "https://github.com/Backspace-me/sportscore-mcp",
+      "description": "Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "sports",
+        "football",
+        "cricket",
+        "remote-mcp"
+      ],
+      "github": "https://github.com/Backspace-me/sportscore-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Backspace-me",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 16,
+      "language": "JavaScript"
     },
     {
       "slug": "ai-k-stock-data",

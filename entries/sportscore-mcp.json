@@ -13,6 +13,11 @@
   "github": "https://github.com/Backspace-me/sportscore-mcp",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "Backspace-me",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2026-12-25",
+  "pushed_at": "2026-12-25",
+  "stars": 16,
+  "language": "JavaScript"
 }
