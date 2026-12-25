@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 211,
-  "updated_at": "2026-12-24",
+  "entry_count": 212,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "n8n",
@@ -3803,6 +3803,28 @@
       "pushed_at": "2026-12-07",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "magent",
+      "name": "Magent",
+      "url": "https://github.com/Marciola/magent-mcp",
+      "description": "Hosted Streamable HTTP MCP server for cited clinical calculators and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "health",
+        "clinical"
+      ],
+      "github": "https://github.com/Marciola/magent-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "Marciola",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-24",
+      "stars": 0
     },
     {
       "slug": "memory-cloud",
