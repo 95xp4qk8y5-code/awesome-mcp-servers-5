@@ -1,0 +1,18 @@
+{
+  "name": "SportScore MCP",
+  "url": "https://github.com/Backspace-me/sportscore-mcp",
+  "description": "Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis. No API key; runs via npx (stdio) or the hosted endpoint https://mcp.sportscore.com/mcp.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "sports",
+    "football",
+    "cricket",
+    "remote-mcp"
+  ],
+  "github": "https://github.com/Backspace-me/sportscore-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
